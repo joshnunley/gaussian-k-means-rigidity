@@ -1,0 +1,323 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+Checking Inverse.lean
+'Lloyd.Face.Profile.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Face.Density.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Face.Density.inv_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Face.Density.inv_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Face.Density.inv_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianLine.lean
+'Lloyd.Gauss.Line.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianTransport.lean
+'Lloyd.Gauss.line_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianProduct.lean
+'Lloyd.Gauss.Small.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Gauss.Small.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianTensor.lean
+'Lloyd.Gauss.product_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianAmbient.lean
+'Lloyd.Gauss.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Gauss.kernel_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianApproximation.lean
+'Lloyd.Gauss.distance_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Gauss.soft_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianCuts.lean
+'Lloyd.Gauss.flat_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Gauss.cut_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianQuantiles.lean
+'Lloyd.Gauss.amount_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Gauss.mass_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianSeparation.lean
+'Lloyd.Gauss.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Gauss.strict_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianParts.lean
+
+Checking GaussianEquality.lean
+'Lloyd.Gauss.equality_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Gauss.strict_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Simplex.lean
+'Lloyd.Geometry.transfer_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.equal_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.gram_of_equal_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.center_of_equal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.optimal_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Patch.lean
+'Lloyd.Geometry.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Tangent.lean
+'Lloyd.Face.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TieCylinders.lean
+'Lloyd.Geometry.cylinder_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.cylinder_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TieContent.lean
+'Lloyd.Geometry.content_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.strict_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking NormalExchange.lean
+'Lloyd.Geometry.exch_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.exchange_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking PlaneDensity.lean
+'Lloyd.Geometry.plane_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Disintegration.lean
+'Lloyd.Geometry.disintegrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TieNormals.lean
+'Lloyd.Geometry.regular_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.regular_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.patch_from_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TieContinuity.lean
+'Lloyd.Geometry.content_zero_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.log_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WinCells.lean
+'Lloyd.Geometry.win_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianExpectation.lean
+'Lloyd.Geometry.expect_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.expect_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SoftStep.lean
+'Lloyd.Soft.deriv_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Soft.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SoftProduct.lean
+'Lloyd.Soft.mask_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Soft.mask_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking StripComparison.lean
+'Lloyd.Geometry.strip_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking CellMoments.lean
+'Lloyd.Geometry.gap_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking CellPartition.lean
+'Lloyd.Geometry.total_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.weighted_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SoftSections.lean
+'Lloyd.Geometry.softT_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.softT_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianChord.lean
+'Lloyd.Gauss.log_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SoftChord.lean
+'Lloyd.Geometry.softPath_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SoftDerivative.lean
+'Lloyd.Geometry.softT_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking PlaneEstimates.lean
+'Lloyd.Geometry.plane_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.slopeBox_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SoftDensity.lean
+'Lloyd.Geometry.smooth_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.smooth_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking FaceDeficit.lean
+'Lloyd.Face.face_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Face.Lifts.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking FromDensities.lean
+'Lloyd.Face.Axis.κidentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Face.SectionData.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SmoothAxis.lean
+'Lloyd.Geometry.smoothAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking StripDerivative.lean
+'Lloyd.Geometry.strip_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SectionsEqual.lean
+'Lloyd.Geometry.zero_gap_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TrueProfiles.lean
+'Lloyd.Geometry.trueProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TrueLimits.lean
+'Lloyd.Geometry.path_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.tail_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking HalfComparison.lean
+'Lloyd.Gauss.half_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SupportingSlopes.lean
+'Lloyd.Geometry.derivative_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SmoothedMass.lean
+'Lloyd.Geometry.weightN_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.weightN_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SmoothedEvents.lean
+'Lloyd.Geometry.observed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking CorrectedMoments.lean
+'Lloyd.Geometry.axis_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SmoothSegment.lean
+'Lloyd.Geometry.smoothSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking PairTests.lean
+'Lloyd.Geometry.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.rank_one_of_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.rank_one_of_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking LiftLimit.lean
+'Lloyd.Face.Layers.tight_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Face.LimitPair.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Face.LimitPair.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Rigidity.lean
+'Lloyd.Geometry.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.stationary_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianLayers.lean
+'Lloyd.Geometry.stream_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.Stream.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianRigidity.lean
+'Lloyd.Geometry.gaussian_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking ShiftedZones.lean
+'Lloyd.Geometry.zone_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianObjective.lean
+'Lloyd.Geometry.top_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.award_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking CompactSites.lean
+'Lloyd.Geometry.clipped_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking CompactObjective.lean
+'Lloyd.Geometry.bounded_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianExistence.lean
+'Lloyd.Geometry.max_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking BellMoments.lean
+'Lloyd.Gauss.bell_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianDistortion.lean
+'Lloyd.Geometry.distortion_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GramSymmetry.lean
+'Lloyd.Geometry.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.gram_revenue' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GramTransfer.lean
+'Lloyd.Geometry.revenue_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking RegularModel.lean
+'Lloyd.Geometry.model_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.model_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking ZoneBands.lean
+'Lloyd.Geometry.tilted_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking OffsetDerivative.lean
+'Lloyd.Geometry.offset_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking ScoreSupport.lean
+'Lloyd.Geometry.revenue_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.fixed_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DistinctSites.lean
+'Lloyd.Geometry.distinct_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TranslatedCells.lean
+'Lloyd.Geometry.translate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking FaceAction.lean
+'Lloyd.Geometry.cell_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.affine_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking LocalCentroids.lean
+'Lloyd.Geometry.local_centroid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking OptimalScale.lean
+'Lloyd.Geometry.gram_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking OffsetGrid.lean
+'Lloyd.Geometry.excess_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SpareDirection.lean
+'Lloyd.Geometry.push_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GridLimit.lean
+'Lloyd.Geometry.clipped_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking IntegratedChange.lean
+'Lloyd.Geometry.change_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking IntegralTruncation.lean
+'Lloyd.Geometry.through_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SpareTests.lean
+'Lloyd.Geometry.spare_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SpanDimension.lean
+'Lloyd.Geometry.spare_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.gram_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking LocalClassification.lean
+'Lloyd.Geometry.local_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.local_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking OptimalClassification.lean
+'Lloyd.Geometry.optimal_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.optima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.affine_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TwoSiteEscape.lean
+'Lloyd.Geometry.two_site_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DimensionGrowth.lean
+'Lloyd.Geometry.strict_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.optimal_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.two_site_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking PairwiseOptima.lean
+'Lloyd.Geometry.pair_local_iff_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking IndependentMaximum.lean
+'Lloyd.Geometry.iid_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking NearCompactness.lean
+'Lloyd.Geometry.near_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking CompactCoordinates.lean
+'Lloyd.Geometry.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking UniformStability.lean
+'Lloyd.Geometry.stable_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.all_dimensions_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GaussianQuantization.lean
+'Lloyd.Geometry.pair_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.sharp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.strict_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.centroidal_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.PairLocal.full_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.min_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.normal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.scale_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
