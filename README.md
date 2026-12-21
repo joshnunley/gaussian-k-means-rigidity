@@ -1,8 +1,14 @@
 # Pairwise local optimality and rigidity in Gaussian k-means
 
-The Lean entry point is [GaussianQuantization.lean](lean/GaussianQuantization.lean). The namespace is `Lloyd.Geometry`, with analytic helpers in `Lloyd.Gauss`, `Lloyd.Soft` and `Lloyd.Face`. The code is separate from the TeX source. The manuscript and the code use the same labeled model, including coincident sites in the optimization theorems. No upstream quantization formalization or separate numerical certificate is a premise of the proof.
+Lean 4 companion to [Pairwise local optimality and rigidity in Gaussian k-means](https://hexagonmath.org/abs/2612.04928) by Joshua Nunley. Version `v2.0.0` retains all 88 population modules from [v1.0.0](https://github.com/joshnunley/gaussian-k-means-rigidity/tree/v1.0.0) and adds 195 modules on joint training scores for Gaussian two-means.
+
+**Coverage.** The population theorems are proved in Lean. The [joint-fit guide](JOINT.md) maps Theorems 10–13 to the deterministic results, sample estimates and conditional implications. The unconditional joint sample conclusions, the limited-product algorithm and the sharp three-fit estimates still rely on written arguments. The results concern feasible training scores. They give no guarantee for the terminal score of ordinary sample Lloyd iteration.
+
+The population entry point is [GaussianQuantization.lean](lean/GaussianQuantization.lean). The namespace is `Lloyd.Geometry`, with analytic helpers in `Lloyd.Gauss`, `Lloyd.Soft` and `Lloyd.Face`. The code is separate from the TeX source. The manuscript and the code use the same labeled model, including coincident sites in the optimization theorems. No upstream quantization formalization or separate numerical certificate is a premise of the proof.
 
 ## Reproducing the build
+
+Run `shasum -a 256 -c SHA256SUMS` in the project root to check the recorded files. Expect one OK per listed file.
 
 Use elan with Lean 4.33.1 and Mathlib revision `0df444a360eaa60ab8c11dca51a86af692955474`. To obtain dependencies on a fresh machine and check the code, run these commands from a fresh clone.
 
@@ -13,11 +19,11 @@ lake exe cache get
 sh check.sh
 ```
 
-The recorded run used an existing Mathlib checkout and its compiled dependencies at that revision. To use an equivalent checkout, set `MATHLIB_PACKAGES` to the absolute path of the directory containing mathlib and its sibling packages, then run `sh check.sh`. Leave `LEAN_BUILD_DIR` unset for a fresh temporary build. The script checks 88 project files in the order in `modules.txt`, with warnings treated as errors. It needs no project objects from an earlier build. Supplying file names to the script is for development with a populated build directory.
+The recorded run used an existing Mathlib checkout and its compiled dependencies at that revision. To use an equivalent checkout, set `MATHLIB_PACKAGES` to the absolute path of the directory containing mathlib and its sibling packages, then run `sh check.sh`. Leave `LEAN_BUILD_DIR` unset for a fresh temporary build. The script checks 283 project files in the order in `modules.txt`, with warnings treated as errors. It needs no project objects from an earlier build. Supplying file names to the script is for development with a populated build directory.
 
-See [the build log](logs/lean.log) for 146 axiom reports. Every listed dependency belongs to the set `propext`, `Classical.choice`, `Quot.sound`. The source was also checked for proof placeholders, new axioms and native decision shortcuts. The recorded platform is macOS on Apple silicon. This repository does not bundle the Lean toolchain or Mathlib. The printed dependencies address proof assumptions, not the adequacy of the chosen definitions.
+See [the build log](logs/lean.log) for 396 axiom reports. Every listed dependency belongs to the set `propext`, `Classical.choice`, `Quot.sound`. The source was also checked for proof placeholders, new axioms and native decision shortcuts. The recorded platform is a Big Red 200 Linux compute node. This repository does not bundle the Lean toolchain or Mathlib. The printed dependencies identify proof assumptions. Correspondence between the formal definitions and the paper requires a separate check.
 
-## What to inspect
+## Population results
 
 | Paper | Formal entry or files | Check |
 |---|---|---|
@@ -31,8 +37,28 @@ See [the build log](logs/lean.log) for 146 axiom reports. Every listed dependenc
 | Limit and rigidity | LiftLimit, TrueLimits, GaussianLayers, GaussianRigidity | The abstract sequence of approximations is instantiated by smoothing the other competitors in the original space. `Stream.data` supplies every field to `rigidity`. The first pass makes every facet positive. The second pass enforces equality on sections. |
 | Existence and stability | GaussianExistence, NearCompactness, GramTransfer, CompactCoordinates, UniformStability | Compactification of each site and compression to the number of labels |
 
-The accompanying work is checked through the main theorems. The square example and the discussion of a classical Hessian formula are for exposition. The paper includes a self-contained bibliography. No numerical calculation or example is used as a premise of the formal proofs.
+The population results are checked through their main theorems. The square example and the discussion of a classical Hessian formula are for exposition. The paper includes a self-contained bibliography. No numerical calculation or example is used as a premise of the formal proofs.
+
+
+## Audit of individual statements
+
+In addition to the selected reports printed during the main build, [AllStatements.lean](checks/AllStatements.lean) requests the axiom dependencies of 1,372 named proofs, including Plan.start and Plan.push. See [the supplemental log](logs/statements.log) after the marker `Checking all named statements`. The audit used clean objects from the same replay for the first 281 modules and recompiled its final two modules in a separate temporary directory. Its source commands are only imports and axiom requests. The inventory covers 531 named population proofs and 841 named joint proofs. It excludes generated declarations and definitions. Six definitions have separate axiom requests in the main log.
+
+For an independent rerun, after preparing the dependencies in `lean`, use a temporary copy of the reporting file and run the following commands from the repository root.
+
+```sh
+(
+  set -eu
+  cd lean
+  test ! -e AllStatements.lean
+  cp ../checks/AllStatements.lean AllStatements.lean
+  trap 'rm -f AllStatements.lean' EXIT
+  sh check.sh $(cat modules.txt) AllStatements.lean
+)
+```
+
+Expect a zero exit status and 1,372 reports after `Checking AllStatements.lean`, each using only the three standard axioms above. No command produces numerical evidence for a theorem.
 
 ## Provenance
 
-Joshua Nunley directed the research and selected the questions. OpenAI Codex (GPT-6) contributed extensively to the mathematics, formalization and automated checks. The face comparison builds on the [preprint sponsored by Toru Tanaka](https://hexagonmath.org/2612.03848v1). The main results here concern ordinary Gaussian quantization and pairwise local optimality. Some parts of this contribution have been checked and understood by a human. No independent human review of the full proof is claimed.
+Joshua Nunley directed the research and selected the questions. OpenAI Codex (GPT-6) contributed extensively to the mathematics, proofs, Lean formalization, writing and automated checks. Separate model reviews informed the exposition and bibliography. The population face comparison builds on the [preprint sponsored by Toru Tanaka](https://hexagonmath.org/2612.03848v1). The population results appeared in [version 1](https://hexagonmath.org/abs/2612.04928v1). The contributor reports the extent of human checking separately in the revision declarations. Automated checks and model reviews supply no human attestation.

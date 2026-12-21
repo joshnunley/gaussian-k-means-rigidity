@@ -1,4 +1,292 @@
-Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mon Dec 21 00:31:12 UTC 2026
+Slurm 9540111, 218
+0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+e66dccef029f7054db14e5a27a21aaa264e0873940d43f25cb78eceb20efc69e  Inverse.lean
+183f7a7b7fa7811ed96c9e552e36e5183f5fde4233fe6075ceea71dd6d28081e  GaussianLine.lean
+2b6c19a59e63d5b9a8762ec89dc8728f63072f76c6e137e7eff7a8e5c012d804  GaussianTransport.lean
+cb79d9a456dac518549fbd79a3956957e61dfe3b4793b3735b32b8301a5a5eaa  GaussianProduct.lean
+b13a643d7d6589faf5c75438d72836d316f501ab5200bc0a8ff2119a971146f0  GaussianTensor.lean
+9f4d5a21c45a4e7863d8f116bb6c28c289c9eba2034e499cfba1a2116e66ee21  GaussianAmbient.lean
+dde367b21b7418f353ac486f0d0a8336db565478dd90eddd25a89344db07deaf  GaussianApproximation.lean
+9125c39e37bde8e500710d8ec47f2f7fa904f3714f2e729410ab8271762d84cc  GaussianCuts.lean
+a47ff21b6f6637997537791bf061197df347dd524765198c7a3e22220429cf20  GaussianQuantiles.lean
+686f41d3a488f91f0a5fbc358f4a4230b501bc8f032b0bb0311b3e6b1d0a94c1  GaussianSeparation.lean
+a381d91dd3534cd76a61effc0ad114e7f2fd9156bc2b4e1f31f002e761df9e9f  GaussianParts.lean
+b20405506198731899401db03b768f4f92514b7be05e0a1d31ee9c5766396b26  GaussianEquality.lean
+f2c65da7537856010ab39b55e2b92eafb724d4f8edb4bedeb0d0468ac16ad21b  Simplex.lean
+0e16d4a0b5a477d2f741551e7050cc2a5e14ed0b7268d4432600feb58f68ae3f  Patch.lean
+e9c22ae325ce564d19f6d7c63ca86993045e75bc3d183c486aa81b56e684f706  Tangent.lean
+e1237d31551ea733a400646ab2dd65aedfe170df70ba5ecf026b2c0a175716bb  TieCylinders.lean
+66e310e950a460bd8bb3f5b9e591baab4c75f31ffa30875fe65ebae1dd4f870d  TieContent.lean
+e13581c921e3b654bec4330ea8938ed538f34ae48dd2ab9665596b820e41dd4d  NormalExchange.lean
+4959d7edf48a2f06534fac10cf6a557114662b3a3670119c259568594722ee9d  PlaneDensity.lean
+a617bfd404442635e28cbd4c28877bef76da48cba921248cb1a4bc01e6e4a47a  Disintegration.lean
+1ad001b479acd57df0c4ee8549be6809a6ea737dcb9f3dd288cdbce3ed9fe0dd  TieNormals.lean
+b2e203f9e439813a5b087178af8eecba3ca400f272e11205f0aaa1817892a6d9  TieContinuity.lean
+9ccc514c3de5509bc7e000b0627f4712115e3bbe2a7daeed7b22f9bdcbb58dc9  WinCells.lean
+0d80c52ffe8df324ddeb3fd02fcadb149080f2eff0f8f0f1dc634b24ccdfe0c7  GaussianExpectation.lean
+0aaf06c58169cda79736d9e48a49f1ad806e8bf3356d57844d781d2cdac4eab3  SoftStep.lean
+c0fe7f586fdcc725bacebd343809b1e1e3fb24d7c06d54639203ad026c57d166  SoftProduct.lean
+07792b76f6a42866deb202a53d77c8a3c2b5ab361b2883d6679080de5aa70d79  StripComparison.lean
+dc82494ad7318e25051dceb705bc572fdf7738340fa42e1294ecf81be8787b1b  CellMoments.lean
+9188b82b015827701b313bfc497fbff99343f29eb7ce1d09e253c7f173cd6dff  CellPartition.lean
+a1192c1437f746fd200dcc627658378e048104508c43eb39fb553bedfec61723  SoftSections.lean
+f8e65a0533f08a9b6abec85e292881a160f4349554c4be5b7217abefa6821985  GaussianChord.lean
+fa3f69c16f930c8ce1cc3e240efe02040bd6690b98a682ea8568b8f85ee59f84  SoftChord.lean
+266a0ba0fb53718483162a5c6f35353ec813efb8a473264f9eb438b9f3329fc7  SoftDerivative.lean
+98025db5a99c0595e439f60a75fe9eb752db9c22a089068b164c304d01642fc2  PlaneEstimates.lean
+2b1b8d067e60d4659bdcadc6f76e5652665fd7e0e785d99966cf43e556e0a529  SoftDensity.lean
+d4096e56b12851063c1b8c3a1bddfda1b6ef4984b2a4515712a9f11965916df9  FaceDeficit.lean
+aac0fe5a795d83c678ac02a73130055afb1f264d80083a705b5312a37578009c  FromDensities.lean
+72cd75be3589ec8707433d6da7a3341335adb24341e5055f0ab11e8dc102c381  SmoothAxis.lean
+9daa1e1ad062c12628fb05801085bdda54946afb55f9664b7e88d96c15001a6c  StripDerivative.lean
+80c8bdc105ab448b92c905499a794a521910cb1868d6fa45e4dea60091e76af9  SectionsEqual.lean
+4cc246acea0c86d1e29784bae6e4d08d56c6cba331ed36c12c2b4497944e01bb  TrueProfiles.lean
+b78bac5dc1ea06ebe2a9ece7dd6166abdc411d47026e7d6e39914ca9eb580417  TrueLimits.lean
+5059329a4c83549059f4bef20c74010fa29ec6069c67f296046dce2c42ef7f34  HalfComparison.lean
+2af32e61eeb53229de4988da29a0f448c50b1466fd1a984a08566aa2963372bd  SupportingSlopes.lean
+b4badd84e396ca9b1f3cedadd3c80c8b83945d61f753663c9dacf611b89fdec1  SmoothedMass.lean
+9403f63bffee2904a22fca0154c46922d459baaa42e080aeed741d303a758737  SmoothedEvents.lean
+6d39b6ab60192e7b2a7343fb350a501b0cf9f0c71422dec47199497aead49161  CorrectedMoments.lean
+8baa408d3a86707b9dc7f126059155042ef4974255a7f1939e8809f5b61f8e2e  SmoothSegment.lean
+cd2a1e1aa23aa1bc08754d94039fd28c6c93507b3dcd939d6829301a1603358d  PairTests.lean
+0a47504f3f669f687675632a851521896e2ddcd26715f140eec4c054473bce07  LiftLimit.lean
+dac4cb41c5b514769d56622d272132b559180d41c38981e4958388ca95ba0233  Rigidity.lean
+45d72da137d53a9e641c062636f45ee3dd635494e21d5201afa408c30b82ecba  GaussianLayers.lean
+765a229890700429d3e2ae49dcb9d2c773b1a3de5ac7c88e482cfa85c700e996  GaussianRigidity.lean
+d533e3ac4f142b9e232a35de7898a19739a2eb7fbec6a651d181679cc54e743e  ShiftedZones.lean
+993d38ea559f026076a119c3ca4bea8a4e03e5cf699ef105947034d3d78e44f9  GaussianObjective.lean
+5d4794e6b0314b0fe6969762de6c2bdc9ccad03c44de98480673b09c1b804679  CompactSites.lean
+a7f70b0c81b6a8611084fd106b60f8cd6e7e5c581513c627b29e09358053a48a  CompactObjective.lean
+08684c34af749f33aee88afdae23ba306c09e68a5e2cf5e5d7f451dfaceed896  GaussianExistence.lean
+6d08bf5b45f5d75c550acbd185ce0ea2d46b2479a0af3d41ae51a030d7c5242f  BellMoments.lean
+4761ec633f99a91fd7deda864fd2fc96a5173ca506ee93201b8fdab9a9cad300  GaussianDistortion.lean
+863f7fb14d643c8dc40effddba10e445097630d9838d3e466a30acabfc2b655d  GramSymmetry.lean
+9419f9ec458227d4b1f0dc05de0c7690fef4c95c7bc8424c430912f714036744  GramTransfer.lean
+ecff8be68634c6fb85b2feb921f7db3654814fa30df61527d17ce12c55de5e47  RegularModel.lean
+a29fb078c8987430ceeb56283056cbbce6706d6121dc1c6960e2ba7d34eadcc9  ZoneBands.lean
+ced6713650ab0b26ad7e7a63a1d2dd4241fd9810359575a3e3eb50addb53648c  OffsetDerivative.lean
+b5ffcaca6883036e6ac9b5bc74b7cd0931eab039d5bc40a6344d327d68392de8  ScoreSupport.lean
+49c63045440580e4cee2a886259d9299a0d4955c10baab860fffb4edb3f78c18  DistinctSites.lean
+62cd3408bb43f62545752b4189b3e36914467a51c1cb14d79af7bb2c47ad63a4  TranslatedCells.lean
+17cd07de2a421483fe2e6ffe3dc8b9dea6716a636f5c9e1438687b4a963322ef  FaceAction.lean
+ffe5b0246e2314e6530183203fd962608a8a6d0a26e81701343e7a346c7f99a4  LocalCentroids.lean
+f3cae495d1caa8123d629190ba70d7cea0dd5e3672bbd10f75310941ad832044  OptimalScale.lean
+f35f4e2c2362c1966006e2ec56ac0062008127d1ab0cf207405e3746b9512d39  OffsetGrid.lean
+d698ad63dde252f362076bf9a122eea5e5693fb448705f16db60bf154d9dc7fd  SpareDirection.lean
+aaac75a5e82f6af74f7e11918fe5be67f9ae057233f266eecf508e59762c5f49  GridLimit.lean
+4516be30760170a552395b2bc1f018092f42fad5ccefd9b4b73b04d18276406a  IntegratedChange.lean
+ab8ff308e668cfc769c050fdff9e4594179a900d624cb442e4fbf0a99d991bfc  IntegralTruncation.lean
+3644ef322dcb2f108ad976bd181ff013cab4b55f48b945eecf48742c9acd37b7  SpareTests.lean
+851a396d6f8f6f8d5e63749f306a8550cb82a646555d6e3c8e5167122766058b  SpanDimension.lean
+dee9a11a9bcd4a804f1f3e667919d4bc612bdfb4529b0f592c714da973ca8764  LocalClassification.lean
+8be88ff2123a13ee4947e281f012f11a870caa7d39002a96c757a50b72859a2b  OptimalClassification.lean
+c9cf0cd377cb6a0514f7092948b10c56263d9c3d6ce1a1b1d866edb73b282ec8  TwoSiteEscape.lean
+92b239c62c0b58404485966263b6979b6bf4d51d4915654935e3b8761f5deac5  DimensionGrowth.lean
+8d5ea725d2eefddc28bec595c382e006ba13d77a2b90c0ea9ce40447bc4759b5  PairwiseOptima.lean
+8ee5bcaaad95e0e63e2ab92ca32c1bc8771108721868ec335aff8cc53808037e  IndependentMaximum.lean
+01dc304ef4087a6e41dc072c69eb2ca1d222a9a6a0915db1d413dd0bc472eda5  NearCompactness.lean
+372b6dac03797bff89511df6775f656d4dd5087b2a634b779529f267e8deea1e  CompactCoordinates.lean
+f5c121f4ecc4d6f7a4dd41064a2170f1511caef1220a7747cee9eeac16da20a3  UniformStability.lean
+68144db0316df3a79b819cc8eba8c30b37a57251bf5449678ddf727d41bc2bfc  GaussianQuantization.lean
+06807227e75dc18e13b61b6119feb3a6e731a74b0aa4d5f5148d8193dc8bb8e6  JointForm.lean
+458a47a9f240628198febe30bbff8645ab204ca2b2b767eec1a64fbc854b0ab0  JointLevels.lean
+0203f1de7d2089213f7454585e7f6bb1fc69ee13d2601318443bc6b8c35d6f64  JointSigns.lean
+5b33a7c9def8e705a8e160dce9250c9499ddeed118dc7de0d2a6dab401d44102  JointBlocks.lean
+f1222aa7588a4f54d1f08040fee795a8b30e0354c5fd7a1e102e9c4320e2680e  JointHierarchy.lean
+d56b0193e2ec3ea0b82062f1a4e5a82b0d8493a4fe99e9c66bb6de0feb216cf8  JointClip.lean
+0521065351500cb052907f512b0382052a23f771155c52946019d96a7ec69602  JointRatio.lean
+58852bb41311a6f5b31f396f09bdb929f73b4a5ef9b87a6d16cd18dd31053e01  JointVariation.lean
+81c3aa556e9ac3d3fceb1292c013669af51bfeb7f72ffb7f59f3169ca997bd0a  JointKernel.lean
+9206f33b089c6b617d23f61679e92678f87e62b67c41c1cd5b2f0a4ddf86d705  JointSliceLimit.lean
+fd75ec83dd2ca9ffad612559b1609a5d5c6d1c2adaa678b29f01fcfde270a4df  JointPrefix.lean
+a06b9119b5964bd8de0f66ae1392d64a344645a3e1d8b3c616b2cf1511cf33fd  JointResidual.lean
+b104e3808bf8874d8b5032f2b4d9c72aaaa13422548d0db187448e4f1f10fad1  JointDensity.lean
+9ffb166d4cdc658133f7b6475c6e9607a578809e8cbdb5450f4a7ef3eb6833dd  JointData.lean
+4523dbb408d5994dc2aa742caeab00c26a0f3468df97df138b63a07d480d1fae  JointCeiling.lean
+d93e361f6c868bf55bdee8f165a6d3ef3df5bd3c27c85b6bdd77f8c3b902950b  JointAlignment.lean
+e34243c676debd9eafe87fa6d8affa6ae7811bc88334dd27703aa9fc8acc13ba  JointPivot.lean
+089a29184bd4249651adc38454c600da245c6a9f398e60afd4d7137185c6e18f  JointRegion.lean
+e3b7ac6d60286ffc8364bbc8230db642012e32a3bfcdda26d03c480536e9b42a  JointCell.lean
+fb79a712791269c11c35faba3d18f395f0c6bbe2bbd44c9e26af53ea383a3ff8  JointGrid.lean
+89e7f94c26a0a12fc558de7222bf4e4eee9316bf7b08a37fff07fdf2663740b6  JointGridBounds.lean
+80ce82b8be272379faa9de476ff640e429c9e13665f460fea414f8d5858143d5  JointOptimal.lean
+3bd9c5c94726f86656bec9ba960f8bc05a3ac3d3ca4982599d6604d9007d6c6d  JointRiemannLoss.lean
+314424a3d07725224e6c3cc04c84022fd2ca69ad9ca695e579eacf4a8f6944af  JointCharge.lean
+c195838a2f2376df9bce5fcfdd3efaae8ba23156e1a6bde63d9926e35b41530d  JointBand.lean
+a9e1299599051c9a79f4ea0e5f79e5dbf9c8fb16accf8edc424b38b301ee6856  JointSeparation.lean
+44120e4a53aaf33e026edf9fb044bc3a40f97c8c89e271951fcb62fae9049b12  JointGrowth.lean
+09e2ec0ddae05aa55339243872f28aa0552529c745f33a291fc642a9ac18aada  JointAmortization.lean
+8761408c0608c15d606ce07c6ea81d8882ef495391dd4200a59e6ea099727407  JointSpan.lean
+2de823e789f02e2f98a8a56fb9dc02cb2fa9d793f118c26516ffa744a3dc85f5  JointPayment.lean
+f449fe6e446e6b00929cd5a924edb4210c7840f7f45d38bba5d4ce5c1abff254  JointChainCut.lean
+cb113af4bb53ca56108ba64b9fb99cbd1f68ff7b45a0491174e5b32577cd5de2  JointChainMetric.lean
+e63d23f6e3ae3849e67483239fc6214a4f91f14c9506aca1e2d9bdfe0a4e7f9f  JointScale.lean
+7a53bdc0704dffc4f4fa17bf201d4cfb6b78f99f0b338522bbe301671f896fd1  JointChainData.lean
+66d6cd91f86b2a1d52715c705808f08cd84379a6d8cf09455ccd5dcb58fa1712  JointStop.lean
+63f0a1527b8d096cb7fc3c7fa320b2d40cead3dec2cc0c0656c74c6499012bc4  JointExpensive.lean
+5f7388c4b8c7f61db2be9fc249902f8d9fae32ee108cfffb2f0c42172343fec9  JointDescent.lean
+dc8a998a80ce86acd318a8176a62747165785c6556f943e894cac7775927f353  JointChainBudget.lean
+97371828855eac508e6f2990b17e0febf61a896964f3728fc2df0380740f3f3c  JointEndpoint.lean
+867a7b2fa296af60bcec88e33c422639ee3bf300e23acce51ee843de717a2019  JointBandSelection.lean
+2ad57a9833dfbf313446033d830f2f78dc845adc5712f805fa44b7214a2b39a3  JointExponential.lean
+beac2753ef96e48f5578e3ea4a1d0ee848327456cef0a6cbb1dd18cccadba1dd  JointRegionChain.lean
+5483ff33be08cf5c293259b0b293506cb244ae270ed7c7de2bf73c5b1bd8de2a  JointCurve.lean
+01775e1be5b3327bc53ccd41c62b637a93fe6aaa5f7a573ef92bcfe4bd67e65d  JointCurveCount.lean
+677dc4993d99f3d2fe3554e1b0d737ef9adb9694c1cf8c0f7e182da1fbb85cd1  JointCurveWitness.lean
+b5f1e927a65806d1dc02156b924b953ba44621f481944c26ac38dff22cfc622f  JointAngles.lean
+cb15cb828930ee08af645a86b12ad6b187bd0fcf47e7046eca4c320499fb67d1  JointWedge.lean
+dae1766bd15d2a78de4023a1f545a24a726418c19b54e512b763728b55e9cdad  JointGaussianPair.lean
+80267820e2a5c8b91b5380b26c9fe393f096b7c58393204bb2c1376fd51b41f8  JointPolarLaw.lean
+828dae90595e131bfbafc1537301627eae2a31a564f42b289c161b2c4c858434  JointFactor.lean
+652b3ad07400d933cb325e4c6d2fe88fe4dd37fa24a09a102cd752e204ddaa5e  JointSignal.lean
+47a3e5be640440bdb4263982aa19db7e289b9022f40a64d078cce96300e8a56e  JointSignalLaw.lean
+ffaaa01017108a27d89b4235382f47e26c4f0d0b78438e9b7fd27908069ada7e  JointForecast.lean
+021d463b9c101adb6f5b26f15b94805e9a62f11c8f9fbdfd2009ebc1b5112f68  JointTower.lean
+e59b0f9ed42976caa948011e3f5b1bef383757c722d203114c664bb178120187  JointReach.lean
+fafe9e385967f5db6bf4fdf69ad4b711c97aa9457b5ce2099a9b1c823ec847bf  JointBottleneck.lean
+4b9610435633adac25a7e48a2786398a9808f033bfcc1ef75b68af67839caece  JointRounding.lean
+bb36dffa4fe19b2f7e1588f3f77873ed03cf2fcc2d31a3735079e5cdcafe778b  JointModulus.lean
+08acb2ce64e44db629f68cf319e7fe4e3a1d143cbf76c00c5aabcdc2b9de485b  JointIntegralGram.lean
+3fdd687d8824eb506661666a0ffc3fd67dd376b311d216189d1dbbe27c491aec  JointKernelOrder.lean
+73c64620546a3663f30468feafdffe8f63a66fc9197803976df8526500a29656  JointArcLevels.lean
+8f017ebae4af8ef9873e8abc9cd8d40cfb391e8deab1d8711aa7bde128300ffd  JointArcSlope.lean
+5e0448752e0cafa7fdebcec1073f79a5b063896bb14d7a7d99034c3b62133911  JointArcGain.lean
+90859bbb37651602d3c3ede5d383eb67dac90f0646d17f457406616c8c6214cd  JointArcRatio.lean
+ea0e39a6d4434b83c08700c336ea7faec2e4c48420d84a997866e70146fcbc7b  JointArcLoss.lean
+568d282975f7a4e51c24ba7d0f7f51bc4caac8634c16290b0394a5298fc293f2  JointArcGrowth.lean
+06df9e9541bc754504f7d3b9854b0408717e7cf01ad3ff3dd7404fadf598bf93  JointArcFlow.lean
+006720bbf94b2f3817d54d4e8c7649c625dc0066533e1abe0dd0bbbf2730f1a4  JointArcDistance.lean
+11e0c8abe4e9f5867ea6c488ddbd2f99a8bb0055f77b091b40ba6827f1a2be85  JointArcBlocks.lean
+40859c78aaf79a558a83ccb1b2f128f3b1b79dc0da22d3dbcc4e4fe5fc7b1da6  JointArcMesh.lean
+669993d2f3d0f5a27cb810ff374683685dea1c671954a2130d8fff157f674315  JointArcLine.lean
+b9eacda16f76eb498beb1b5ec458f6c7decccf8436b775c83a8f02da01f70392  JointArcJoin.lean
+2ff1691fb9af6d9c97b07bff11934feba190a5156f8665f567ebd2261f189361  JointArcLength.lean
+34d13447b67f997a21e060c5d3b6727418dec929e364972560c2233e4fd4b3cc  JointArcScale.lean
+5fc20881bcc01806a9b33010d566a4b970e6da39988377fa61337867a6d8af0a  JointArcTarget.lean
+51ae7839fd614ec825cb63ae837c5cc7c70cdd48e3c40e1461914653b2a4d84d  JointMGF.lean
+9c6700b823bb965dd82c67f8e9b8f9ba3096658deab328223f9de2db728e1025  JointMGFRow.lean
+cffe50dc844dd94e2389954927475d6a8db6c04fbade8f74d14cf0bc321b28a0  JointSample.lean
+36101fb6d9b2672dc0b59b21900e76ceec597b991d2de20d799c8423f3860ce1  JointSampleTail.lean
+3275866145334d4b9e2c3a77701dfca8afbbe9a32d04010916563d1b8c9a2232  JointPacking.lean
+3602fd98edc97a9de3565e638ca5992153fb27fa17e2cf855a2dba813b0108e7  JointNet.lean
+e5a8344a0dc4c7e6505f9158f7c565a1bb66261b785e937361ededc51f6b98de  JointNetPairs.lean
+8a84dd843bb75666204ddd7cee6a2eb229f97c5e5f62727b2fc652aef054c0fd  JointNetScales.lean
+ff6eaef80e317b6f5ef810209a268938fda3354e31c5c4243f03fe423ddbf512  JointNetLimit.lean
+7d69975dace9dffbbb01fa78aa86344aa0c3aaf2686f09228afd8041d4d83772  JointNetUnion.lean
+ebd12878098dce0e882f107b6160f0917d1d86b60c21f693dff75569b90b9c04  JointUniformScore.lean
+6a387e923252147086e0b50eb2a549f4b432824f23f4d805d68a974af14c8dd2  JointTypical.lean
+4eca588f91835cf2ad0707e8df50c75be7e0c576bf70b2a7803a1c3e61373d26  JointPathTransfer.lean
+043bfe81aaa51a7d894c7b2fcbf536ad72fe87423ac958d4b2f1c2a9cd355914  JointFitTransfer.lean
+822ee5f768c22c0e941ecaa1f7e7d3b9ede67bf4c946871d52c29a27e878dbd6  JointAngleTransfer.lean
+a0eb7551a14e88cfab5877ad1b7d3114180a032169f2b2089d04a61d8374b753  JointNormalMean.lean
+14fde35b9167cdc23e9789a3370ea044ec72be9f42aed3f3ee121fe966d6f52d  JointAbsMGF.lean
+81c44c0e2a8260acf2ded87b6cd16cab932bf48f00a58b3a544616db42c53700  JointScoreMGF.lean
+d9743076b609b35a5dead8153fcf769a619685d6581f3f38c93a2c0ce2f2ecfe  JointScoreBound.lean
+f45c9da0b111d7ded06b94ec30199480c0521a03df6407205845cdc337eec498  JointRegression.lean
+386eedd98a047b6c581cf0d6f63222fd50680e1d66effaad909cae5a16cad9cc  JointForecastLinear.lean
+534c8022413553714b9e39917c0593f61f03546e08862183279de3df864a66fe  JointKernelLinear.lean
+cdb7bc0c534e3d84ffbcca297bfc961416d67fc1043c73ec0286e5c74f184d9f  JointTwoSites.lean
+6781509ad6177ee3126d27a9157414c251ddfb9041011b5b231315d37c1cc0d8  JointAbsInterval.lean
+90b59f5a2fe0ea4196b39d041014da627815978599cfbf42a9c8da6bd46c963a  JointAbsCut.lean
+5db3409004613f8998772643de517420321a702449575e528953bc453e934aaf  JointAbsIdentity.lean
+ecb769a96cd8d4caffbee111d38dda0f668b53c9f1986d02b4ce140855e4f0cc  JointChi.lean
+487404f1e6dc127fc92a69179a7dd37117827c4c63bbefc6ad2a8fd7e0a95814  JointCubicTaylor.lean
+22d2650f14ec705b0635bc6650eeee4283b80536e8d93f663673d92788c89dac  JointChiConvex.lean
+44d4f71a25f6883f16c1fae0a4c106dbdc77035da99ba6c00b5ee7b69a49e38c  JointExpTaylor.lean
+16ae7bd1f8607be6aab1e5b53d04331fa608faa0d438b9801327fce1d343461f  JointWeighted.lean
+427f64c018a7aa2f3902ed794324c789f00709b7e498db9b6284a8f9d62d4af3  JointPowerLocal.lean
+5bf9278692bbcf0108876d809ab6be6d5b1322002ef37ac38caf7c743c8dfce8  JointRow.lean
+abf7a8255f9d660c85a66a0d58980b7391b576c5a13d2cd7c305a6cd9eca8036  JointPowerGlobal.lean
+5c84beb14daccd93a0559b9317955e7d06be6dfb1d78ca0a276c3dc6a75c044b  JointField.lean
+dd3feec0729257e7f31f672fef2edeca6121fd79c34ed4aa607534bd12d1da65  JointAverage.lean
+27c7966e1852c610c618f744ce159b34102cc701b179bd5dbb7b3af7aae6405e  JointWindow.lean
+d41248d0469b4c88d5bea1faf00880d72f6683843e67e88e22584c86280b6c55  JointExpEnvelope.lean
+fcf9b3a6357beb52c275036a19c5636ae79496075c406847476dcf6e5ba16b04  JointPowerError.lean
+63cd27cd5abde0487393091cb2cdbad906dd7552dcd85aee0772aa7599d264ac  JointInsert.lean
+594254a9d5ed22de9083a4a6516e756f17b308357b20cc2725c64e029b55f67a  JointRowLaw.lean
+3d47ab546a9cf3b9312d02e953d901afda63e181a908f5c60b3d3b0bdc61089d  JointInsertMean.lean
+a42e32913c9fc3a08dc0092e42a0cef8d7197e379f3d469bee2c7bf7f8459013  JointRowReplace.lean
+cbcd53e1928e5b7ac483a26dbcf94b4882c1bf0a4944209e5aa811c96f95b54e  JointRowMoment.lean
+2a57e3bf4ff4952ff2d72ee591a325eb4b1b1f26d1aab181577b9b90a0f1d153  JointRowSubgaussian.lean
+ee20c731af774e0bf85628208ead0ce3b423555b5da12e5dc5e6eb90926e2e7c  JointRowGaussian.lean
+61ce9ede3e9245f2268abbb07891747fbf283e0a2c061f0478f44d9f54541408  JointPartition.lean
+192a8dec357a2ff278829ff1aaf210140d123cfd53bc72b2408f0c18a9ef26d7  JointShift.lean
+73e30b2aa4c7e75570b143425c2f113d6ee0f8dc2bb2f8077b356fef6412a10e  JointShiftProd.lean
+1da7b26aef8bcc9722d3f683743c4e1110d1cfd0e195122fba186f9fd99fbd20  JointShiftIID.lean
+059855cf56fe97f23df1a61d85633665e4729372fb7073fc40351c7bab8ac4e3  JointGaussianSum.lean
+1001c7525247378883ed0036d79b349a25f2adaec7f3d5595af2dd0581654930  JointRowScale.lean
+37cb9db634e15b0202e109202293e5331e360b8ad3b407eaacd23bc21b6f1777  JointReplacement.lean
+049abaeac99d5a60b49799e499eaf654bc2a36f43093fa938871d16f11484831  JointFractionTail.lean
+02bd44774e879d5b4bf0de5c26ef887f5460594b484f6b7140722134d9703ee6  JointTrialBound.lean
+e2af2512b06ec0bb1624d365f45853ae8d350716a8248753578529b13b0bca23  JointPersistent.lean
+1ddb840103475344d11c8bf29f8b2ea1abd6dab3f085595b6bbcec4d89621778  JointTrialTransfer.lean
+33573b013557c9b42ff3fb63ece4b0515a8fd61829d6bd9d2f2bba6ec67dea7c  JointTypicalFinite.lean
+a81a2753ee8996c647bbcd731d02471a6c62af6bae6e948b80c4ac02070a86dd  JointTarget.lean
+75e03ebcf59096bbada141e1443c2cc6edd9cc9b502277477a76ce77639e0562  JointCompactUpper.lean
+c9a8bc55f8c43999be6c46e5688c61787f41cf1f56cf7e873def7e205fdfc9be  JointHeat.lean
+43df7d61f6dabbc195269af99a233ab8daffae376515837b4cf6b0e37649800a  JointHeatLeaf.lean
+4723428ef6cd6c09a875064490ee518289db461d33ca1453487b8667042f3c2e  JointHeatPower.lean
+1a2d530f6ee71bbf64f8faa93792db66cf4a2f550eabdbf3cd7363ee553833c0  JointHeatRaise.lean
+099b180b2206ba4179709e9000e4a33a249e1431734d3534002ba8512eb65927  JointHeatRate.lean
+df2d94bc89d6ab2371db1d5c98f808c3dabb1625b1a2312182bcea854ae38cb4  JointHeatIBP.lean
+c77da8a51b194ace38094e48bfab2b93ad943717bf1fd467ce65a0410bdc3a9a  JointHeatDom.lean
+4895b37795578ed67229b709b73b12d42041e26fdae84b203ae498cc7d0be291  JointHeatAlgebra.lean
+90bdc5a82b40391275d2107da7d2da91752400f9a59c5704ddf0ad987d36091e  JointHeatGrowth.lean
+7fed4bd3cbaa5ff8cd619f4122654181039ac917de3d53edff6095db0c470f51  JointHeatAverage.lean
+7c95db3f36e085e8bb8ebab343ed8777c6aa7cdd384512362fdae06f8e7f54ac  JointHeatShift.lean
+699315c6484219abca6d6d0646aa18432d832c3b02a5291ad81b0703fb0b059a  JointHeatStein.lean
+d8bcdefab41551e88c88ac71eed39064d3cde38bea292b979db2618362492add  JointHeatTime.lean
+9a8fc5051e0c9a0fc6ae1e7cc8253b980d3a580122df96b69eefc4d0c2c5945c  JointHeatStep.lean
+1085f87b2b01742229d741270dcdfe391302a2c5f827663dd063b5ba0b9fb8c5  JointHeatTest.lean
+40ebc13ae3898e1081b61eb90467c35b021f59d15e8e7c47a0fd06eb24ae1b35  JointHeatEndpoints.lean
+2b06a123960b4173b314cfeaac752d0972f1b896a8505d753984d705486f97e0  JointHeatCommon.lean
+d8ec55de38d5c7296003b00d86722396e20fd7e0d0eb38b3051f4e9ccbbabd58  JointHeatFinish.lean
+4e7d4e734c56063027b5f3b290bcfbed27ad45a6113dc61ae47edea1fc91d91e  JointSquareNormal.lean
+53eb24dffbe039c45f37568f835e520a269486a504a5812fc788d7e0908d8598  JointSquareDet.lean
+53f61859b886b4fc03aaf475c8653fca13ba679c3feb53d7507ac237ec71c524  JointSquareInverse.lean
+de538c389f14327426bee99b6cd52c4c3c5180cad1d81f3029e8067e98e2cb90  JointSquareStep.lean
+cdda2935c90b0a98807e9411990a0fe7ab818d890c78863c711e8b8b6f34179f  JointRowPotential.lean
+420a7099914c88b34884aff10708a1ac3dd5b0960a45a17fe8c62a5d11ab9fed  JointProfileStep.lean
+4c8d2dc295ad8d03a73bf2a6d85fb280c2dfc6235d3c1407dde7b6338a299f5d  JointProfileAll.lean
+57a2fa8d3a23a6becfcc861e80dbed504efde1de5e40c684cca039014c03628a  JointListObstruction.lean
+617c53072031536a1848ba67103a536f997c1693d87c25e0fdf0bd01c27bd69a  JointLinearCov.lean
+3356bace993bf68034d18418c2fdfbcd9e4401b6e8d1d4d05fd79ca72102cec0  JointProfileSum.lean
+f1487417329b5b6925b860e2087ec6e595b4339a282488343e7b27b34f0509d7  JointProfileLayer.lean
+3525fbf3639c6cbd3638adb479613d5635f51ee4b5489e78daf849e450357e8e  JointMatrixYoung.lean
+5ec184e5a0d549dd88a2ebaaf4ce7ae5f5bc7319455031dce22255487abe8d5e  JointBudgetLeaf.lean
+73e33b50dc746f27cc6afac0a99fe4192c49315e4f4769ea0bd8f132d529ec81  JointCert.lean
+b97f957d3dcf33804300ea0ab09e2e9c65d4e45e79e73006498f136792f16660  JointCertLayer.lean
+d4632cb262d430eebcfc43ca30859884642840531fe5115f61b532858a59f8a1  JointCertStart.lean
+dee1c15d98b1874629d93b0a2ec1d16f58762f326c4674f025facc216217518e  JointSchedule.lean
+702356936e5cb94efcc2f731f16ce5d243375b262cb45afc495f25b3b69aa1cc  JointDiscreteTrial.lean
+d442120da11d6aec88c387327ca9886c69d06b65aba63b98955d4e86f0d49bae  JointDetProduct.lean
+c05d311f2f8b810b0555572589b1ddf691765f303df2c2d762dcb31a08acebf7  JointLogDerivative.lean
+b72ce98ddf268a69adf109de970df91939de476504f52e5726c60a191d348796  JointStoppedCost.lean
+c1fe24247f92cb63822be1b35fbd9cee4d31a59e704e37a19fca02e2194032fb  JointFiniteTrial.lean
+37a210dc41b5b3dae857a4b2bada124d59645303cd43308c1229145e4b8f3e05  JointInverseDerivative.lean
+db9002db901ac75f72227b182b538e2ca603b822ef471dfa9547e0399750601d  JointMatrixCalculus.lean
+1e35245ea21bdf6a7c7c1a6beaa756f7f411d701600a83184583b2a636dfbb38  JointTraceCost.lean
+5b78bced20fa7de3d091b2411593a1e4eff7bd9e5c7083bf76fcb393727270b4  JointReciprocal.lean
+4b756f196b2145efc2037640067c79c2ed2608d26804cee4cdece8761bef6308  JointMatrixGradient.lean
+dacbcaf224c52b699b346d4a6c372035db266c20bc8324610e8a4de2c33fd4a4  JointStrictDual.lean
+f7c0d82ca740e1a5bd076171fa8e9761a8860fa56434e3d2b8db8020b1785bea  JointEndpointTest.lean
+db6e03be0e89b19b5b08231f056326f3170fd0c7403fa2b01abad99545283ac1  JointJumpTest.lean
+3a23ed8f32ab03bc142559a0149ef6af71fbddb6ef1a2caeaca371495c1a5574  JointJumpLine.lean
+e05f395b1be685c9fe9745b1d365421b0503b3d55fe03a35b6d9f6be8bd1ae4d  JointJumpDerivative.lean
+814a73169ca4de80ce0de56831f463fce36c2cf0290ed9b153c8b1245ce8ffb8  JointJumpRolle.lean
+8296d74fd0d30af990ca1cd7d9d5350488867c158cd811f263ccc64d41f53fb0  JointMatrixOrder.lean
+b570893449938c3fac4dc5610c3722ffc09fc179c08f79e7b21be4c0bfb80db1  JointJumpSupport.lean
+b8d965742bc90984e7e89df1053974f3c3857f1f159fde3ae35f8dfbfbfcb068  JointOrderGradient.lean
+046b4e9e5d1baa220c7f0d62d2156c98f48593465faffde26f356814bde46275  JointGradientSlice.lean
+1f0b2e7ca11ab7767c1c0f30b93e2bf3afe8e01ab3fc3238e30f72af4845be22  JointMatrixLimit.lean
+b7d907e34c9b7f6f46bc87fe7e00becd0717b2e2d8a1ea305cd9f6bb971b7fc4  JointClosedCone.lean
+e7f1e704de6c64c06cdd1359f8b504e8cd074472f24796ae7b831e289d0aed53  JointAdjacent.lean
+1c400e953102f79aaf05961ff2cb6c03cbafdf477fcc49cb33e0f2321d8beca8  JointNoJump.lean
+ef73c9f8c917a9e3df91671b50fb96a8e1ca56f05f7a119122013b28e879d6d2  JointInitialJump.lean
+c02ec6c3ee619958aea77212bd749afcca11b7f77289b3ded9672a1e7bf7b584  check.sh
+3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71  lean-toolchain
 
 Checking Inverse.lean
 'Lloyd.Face.Profile.near' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -321,3 +609,645 @@ Checking GaussianQuantization.lean
 'Lloyd.Geometry.min_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Lloyd.Geometry.normal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Lloyd.Geometry.scale_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointForm.lean
+'Lloyd.Joint.null_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.coincide' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointLevels.lean
+'Lloyd.Joint.slice_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSigns.lean
+'Lloyd.Joint.anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.hierarchy_of_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointBlocks.lean
+'Lloyd.Joint.block_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.clip_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHierarchy.lean
+'Lloyd.Joint.signed_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.hierarchy_iff_psd_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointClip.lean
+'Lloyd.Joint.Charged.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointRatio.lean
+'Lloyd.Joint.ratio_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointVariation.lean
+'Lloyd.Joint.finite_clipping' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointKernel.lean
+'Lloyd.Joint.ratio_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.scaled_secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSliceLimit.lean
+'Lloyd.Joint.trunc_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointPrefix.lean
+'Lloyd.Joint.GramPath.cross_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.GramPath.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointResidual.lean
+'Lloyd.Joint.GramPath.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.GramPath.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointDensity.lean
+'Lloyd.Joint.area_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.weighted_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointData.lean
+'Lloyd.Joint.Blocks.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Blocks.innovation_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointCeiling.lean
+'Lloyd.Joint.Blocks.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Blocks.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointAlignment.lean
+'Lloyd.Joint.Blocks.small_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Blocks.small_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointPivot.lean
+'Lloyd.Joint.pivot_angles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.angles_of_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointRegion.lean
+'Lloyd.Joint.Region.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Region.hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointCell.lean
+'Lloyd.Joint.cell_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointGrid.lean
+'Lloyd.Joint.TreeGrid.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointGridBounds.lean
+'Lloyd.Joint.TreeGrid.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.TreeGrid.gain_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointOptimal.lean
+'Lloyd.Joint.optimal_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointRiemannLoss.lean
+'Lloyd.Joint.left_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.right_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.scaled_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointCharge.lean
+'Lloyd.Joint.Blocks.charge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Blocks.mass_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointBand.lean
+'Lloyd.Joint.kernel_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.band_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSeparation.lean
+'Lloyd.Joint.noisy_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointGrowth.lean
+'Lloyd.Joint.Blocks.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointAmortization.lean
+'Lloyd.Joint.force_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSpan.lean
+'Lloyd.Joint.Blocks.span_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointPayment.lean
+'Lloyd.Joint.Blocks.payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointChainCut.lean
+'Lloyd.Joint.chain_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointChainMetric.lean
+'Lloyd.Joint.mass_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.mass_step_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointScale.lean
+'Lloyd.Joint.ChainScale.pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointChainData.lean
+'Lloyd.Joint.Chain.first_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointStop.lean
+'Lloyd.Joint.Obstruction.growth_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointExpensive.lean
+'Lloyd.Joint.Obstruction.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointDescent.lean
+'Lloyd.Joint.Obstruction.no_hit_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointChainBudget.lean
+'Lloyd.Joint.Chain.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointEndpoint.lean
+'Lloyd.Joint.Chain.enter' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointBandSelection.lean
+'Lloyd.Joint.Chain.edge_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointExponential.lean
+'Lloyd.Joint.Blocks.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointRegionChain.lean
+'Lloyd.Joint.NearRegion.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointCurve.lean
+'Lloyd.Joint.sample_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointCurveCount.lean
+'Lloyd.Joint.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointCurveWitness.lean
+'Lloyd.Joint.path_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointAngles.lean
+'Lloyd.Joint.HalfTurn.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointWedge.lean
+'Lloyd.Joint.angle_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointGaussianPair.lean
+'Lloyd.Joint.normal_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.projection_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.pair_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointPolarLaw.lean
+'Lloyd.Joint.disagreement_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.gaussian_sign_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointFactor.lean
+'Lloyd.Joint.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSignal.lean
+'Lloyd.Joint.Signal.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Signal.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSignalLaw.lean
+'Lloyd.Joint.Signal.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Signal.first_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointForecast.lean
+'Lloyd.Joint.Signal.forecast_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointTower.lean
+'Lloyd.Joint.Signal.tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.innovation_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointReach.lean
+'Lloyd.Joint.Reach.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointBottleneck.lean
+'Lloyd.Joint.bottle_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.bottle_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointRounding.lean
+'Lloyd.Joint.round_angles' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointModulus.lean
+'Lloyd.Joint.finite_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointIntegralGram.lean
+'Lloyd.Joint.integral_gram_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointKernelOrder.lean
+'Lloyd.Joint.kernel_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcLevels.lean
+'Lloyd.Joint.Arc.scale_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcSlope.lean
+'Lloyd.Joint.Arc.feature_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcGain.lean
+'Lloyd.Joint.Arc.total_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcRatio.lean
+'Lloyd.Joint.Arc.loss_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcLoss.lean
+'Lloyd.Joint.Arc.Evolution.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcGrowth.lean
+'Lloyd.Joint.Arc.Evolution.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcFlow.lean
+'Lloyd.Joint.Arc.run_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcDistance.lean
+'Lloyd.Joint.Arc.run_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Arc.run_features' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcBlocks.lean
+'Lloyd.Joint.Arc.run_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcMesh.lean
+'Lloyd.Joint.Arc.mesh_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Arc.mesh_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Arc.mesh_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcLine.lean
+'Lloyd.Joint.Arc.line_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcJoin.lean
+'Lloyd.Joint.Arc.Chords.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcLength.lean
+'Lloyd.Joint.Arc.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcScale.lean
+'Lloyd.Joint.Arc.choose_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Arc.choose_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointArcTarget.lean
+'Lloyd.Joint.path_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointMGF.lean
+'Lloyd.Joint.symmetric_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointMGFRow.lean
+'Lloyd.Joint.rowDiff_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSample.lean
+'Lloyd.Joint.iid_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.score_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSampleTail.lean
+'Lloyd.Joint.score_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointPacking.lean
+'Lloyd.Joint.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointNet.lean
+'Lloyd.Joint.sphere_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointNetPairs.lean
+'Lloyd.Joint.Cover.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointNetScales.lean
+'Lloyd.Joint.Cover.expense' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointNetLimit.lean
+'Lloyd.Joint.Cover.modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointNetUnion.lean
+'Lloyd.Joint.Cover.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointUniformScore.lean
+'Lloyd.Joint.uniform_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.score_log_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.score_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointTypical.lean
+'Lloyd.Joint.Regime.modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointPathTransfer.lean
+'Lloyd.Joint.transfer_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointFitTransfer.lean
+'Lloyd.Joint.transfer_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.transfer_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointAngleTransfer.lean
+'Lloyd.Joint.transfer_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.transfer_angles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.transfer_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointNormalMean.lean
+'Lloyd.Joint.normal_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointAbsMGF.lean
+'Lloyd.Joint.centered_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointScoreMGF.lean
+'Lloyd.Joint.score_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointScoreBound.lean
+'Lloyd.Joint.score_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointRegression.lean
+'Lloyd.Joint.Signal.regression' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointForecastLinear.lean
+'Lloyd.Joint.Signal.predict_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.projection_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointKernelLinear.lean
+'Lloyd.Joint.kernel_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointTwoSites.lean
+'Lloyd.Joint.empirical_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointAbsInterval.lean
+'Lloyd.Joint.Absolute.rem_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointAbsCut.lean
+
+Checking JointAbsIdentity.lean
+'Lloyd.Joint.Absolute.pair_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointChi.lean
+'Lloyd.Joint.chi_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointCubicTaylor.lean
+'Lloyd.Joint.Trial.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointChiConvex.lean
+'Lloyd.Joint.chi_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.chi_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointExpTaylor.lean
+'Lloyd.Joint.Trial.exp_cubic_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointWeighted.lean
+'Lloyd.Joint.Trial.cost_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.cost_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.gradient_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointPowerLocal.lean
+'Lloyd.Joint.Trial.power_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointRow.lean
+'Lloyd.Joint.Trial.row_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.row_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointPowerGlobal.lean
+'Lloyd.Joint.Trial.power_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointField.lean
+'Lloyd.Joint.Trial.field_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.field_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointAverage.lean
+'Lloyd.Joint.Trial.Weights.exp_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.Weights.cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointWindow.lean
+'Lloyd.Joint.Trial.window_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.window_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointExpEnvelope.lean
+'Lloyd.Joint.Trial.exp_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointPowerError.lean
+'Lloyd.Joint.Trial.jet_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointInsert.lean
+'Lloyd.Joint.Trial.Weights.insert_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.Weights.insert_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointRowLaw.lean
+'Lloyd.Joint.Trial.RowLaw.mean_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointInsertMean.lean
+'Lloyd.Joint.Trial.RowLaw.jet_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointRowReplace.lean
+'Lloyd.Joint.Trial.RowLaw.replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointRowMoment.lean
+'Lloyd.Joint.Trial.abs_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointRowSubgaussian.lean
+'Lloyd.Joint.Trial.sample_row_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointRowGaussian.lean
+'Lloyd.Joint.Trial.gaussian_row_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointPartition.lean
+'Lloyd.Joint.Trial.fraction_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointShift.lean
+'Lloyd.Joint.Trial.RowLaw.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointShiftProd.lean
+'Lloyd.Joint.Trial.ShiftLE.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointShiftIID.lean
+'Lloyd.Joint.Trial.ShiftLE.iid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointGaussianSum.lean
+'Lloyd.Joint.Trial.avg_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointRowScale.lean
+'Lloyd.Joint.Trial.sample_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.normal_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.replacement_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointReplacement.lean
+'Lloyd.Joint.Trial.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointFractionTail.lean
+'Lloyd.Joint.Trial.sample_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointTrialBound.lean
+'Lloyd.Joint.Trial.net_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointPersistent.lean
+'Lloyd.Joint.Trial.ratio_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointTrialTransfer.lean
+'Lloyd.Joint.Trial.TrialBound.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointTypicalFinite.lean
+'Lloyd.Joint.Trial.score_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointTarget.lean
+'Lloyd.Joint.Trial.test_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointCompactUpper.lean
+'Lloyd.Joint.Trial.upper_iff_persistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeat.lean
+'Lloyd.Joint.Trial.Heat.Flow.gb' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatLeaf.lean
+'Lloyd.Joint.Trial.Heat.leaf_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatPower.lean
+'Lloyd.Joint.Trial.Heat.Flow.power_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatRaise.lean
+'Lloyd.Joint.Trial.Heat.Flow.raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatRate.lean
+'Lloyd.Joint.Trial.Heat.Flow.Test.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatIBP.lean
+'Lloyd.Joint.Trial.Heat.normal_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatDom.lean
+'Lloyd.Joint.Trial.Heat.Regular.deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatAlgebra.lean
+'Lloyd.Joint.Trial.Heat.Regular.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatGrowth.lean
+'Lloyd.Joint.Trial.Heat.Controlled.move_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatAverage.lean
+'Lloyd.Joint.Trial.Heat.Controlled.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatShift.lean
+'Lloyd.Joint.Trial.Heat.average_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatStein.lean
+'Lloyd.Joint.Trial.Heat.Flow.drift_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatTime.lean
+'Lloyd.Joint.Trial.Heat.Flow.next_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatStep.lean
+'Lloyd.Joint.Trial.Heat.Flow.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatTest.lean
+'Lloyd.Joint.Trial.Heat.Flow.Test.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatEndpoints.lean
+'Lloyd.Joint.Trial.Heat.Flow.Test.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatCommon.lean
+'Lloyd.Joint.Trial.Heat.Flow.Test.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointHeatFinish.lean
+'Lloyd.Joint.Trial.Heat.Flow.Test.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSquareNormal.lean
+'Lloyd.Joint.Trial.Quad.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSquareDet.lean
+'Lloyd.Joint.Trial.Quad.log_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSquareInverse.lean
+'Lloyd.Joint.Trial.Quad.inverse_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSquareStep.lean
+'Lloyd.Joint.Trial.Quad.integrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointRowPotential.lean
+'Lloyd.Joint.Trial.Quad.integrate_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointProfileStep.lean
+'Lloyd.Joint.Trial.Quad.Cap.change_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointProfileAll.lean
+'Lloyd.Joint.Trial.Quad.Cap.restore_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointListObstruction.lean
+'Lloyd.Joint.transfer_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointLinearCov.lean
+'Lloyd.Joint.Trial.Quad.restore_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointProfileSum.lean
+'Lloyd.Joint.Trial.Quad.Cap.restore_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointProfileLayer.lean
+'Lloyd.Joint.Trial.Quad.Budget.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointMatrixYoung.lean
+'Lloyd.Joint.Trial.Quad.young_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointBudgetLeaf.lean
+'Lloyd.Joint.Trial.Quad.leaf_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointCert.lean
+'Lloyd.Joint.Trial.Quad.Cert.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointCertLayer.lean
+'Lloyd.Joint.Trial.Quad.Cert.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.Quad.Cert.integrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointCertStart.lean
+'Lloyd.Joint.Trial.Quad.cert_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSchedule.lean
+'Lloyd.Joint.Trial.Quad.Schedule.gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointDiscreteTrial.lean
+'Lloyd.Joint.Trial.Quad.Schedule.trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.Quad.Schedule.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointDetProduct.lean
+'Lloyd.Joint.Trial.Quad.matDeriv.det_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointLogDerivative.lean
+'Lloyd.Joint.Trial.Quad.logdet_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointStoppedCost.lean
+'Lloyd.Joint.Trial.Quad.stopped_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointFiniteTrial.lean
+'Lloyd.Joint.Trial.Quad.Plan.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointInverseDerivative.lean
+'Lloyd.Joint.Trial.Quad.matDeriv.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointMatrixCalculus.lean
+'Lloyd.Joint.Trial.Quad.matDeriv.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.Quad.pair_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointTraceCost.lean
+'Lloyd.Joint.Trial.Quad.quadratic_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointReciprocal.lean
+'Lloyd.Joint.Trial.Quad.strict_recip' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointMatrixGradient.lean
+'Lloyd.Joint.Trial.Quad.matDeriv.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.Quad.Young_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointStrictDual.lean
+'Lloyd.Joint.Trial.Quad.dual_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointEndpointTest.lean
+'Lloyd.Joint.Trial.Quad.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.Quad.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointJumpTest.lean
+'Lloyd.Joint.Trial.Quad.jump_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointJumpLine.lean
+'Lloyd.Joint.Trial.Quad.segment_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointJumpDerivative.lean
+'Lloyd.Joint.Trial.Quad.gap_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointJumpRolle.lean
+'Lloyd.Joint.Trial.Quad.jump_rolle' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointMatrixOrder.lean
+'Lloyd.Joint.Trial.Quad.relative_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointJumpSupport.lean
+'Lloyd.Joint.Trial.Quad.left_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.Quad.right_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointOrderGradient.lean
+'Lloyd.Joint.Trial.Quad.G_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointGradientSlice.lean
+'Lloyd.Joint.Trial.Quad.diffG_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.Quad.CellTest.sandwich_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointMatrixLimit.lean
+'Lloyd.Joint.Trial.Quad.soft_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointClosedCone.lean
+'Lloyd.Joint.Trial.Quad.tangent_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.Trial.Quad.CellTest.tangent_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointAdjacent.lean
+'Lloyd.Joint.Trial.Quad.Adjacent.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointNoJump.lean
+'Lloyd.Joint.Trial.Quad.no_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointInitialJump.lean
+'Lloyd.Joint.Trial.Quad.initial_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+All modules passed.
+Mon Dec 21 00:48:22 UTC 2026
