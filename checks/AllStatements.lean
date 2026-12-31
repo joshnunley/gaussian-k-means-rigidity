@@ -281,7 +281,99 @@ import JointClosedCone
 import JointAdjacent
 import JointNoJump
 import JointInitialJump
-
+import AccessCouple
+import AccessRegion
+import AccessMarks
+import AccessReveal
+import AccessTail
+import AccessMicro
+import AccessMachine
+import AccessRun
+import AccessPast
+import AccessSums
+import AccessNormal
+import AccessSlack
+import AccessCross
+import AccessEscape
+import AccessLimit
+import AccessTriangle
+import AccessCells
+import AccessPath
+import AccessSize
+import AccessNet
+import AccessMesh
+import AccessGood
+import AccessEvent
+import AccessTrials
+import AccessBlock
+import AccessPasses
+import AccessTransfer
+import AccessGroups
+import AccessPersist
+import AccessProcedure
+import AccessConfine
+import AccessSamples
+import AccessPlan
+import AccessReplay
+import AccessSmall
+import AccessFollow
+import AccessRows
+import AccessReach
+import AccessApprox
+import AccessFrame
+import AccessDirection
+import AccessResidual
+import AccessSelect
+import AccessConstruct
+import AccessDefect
+import AccessAugment
+import AccessRealize
+import AccessPredict
+import AccessSeed
+import AccessChrono
+import AccessDecompose
+import AccessTimely
+import AccessMember
+import AccessAssemble
+import AccessAttain
+import AccessSlim
+import JointAlgorithm
+import JointDualKernel
+import JointDualCost
+import JointDualOrder
+import JointDualPath
+import JointDualFirst
+import JointDualExist
+import JointDualJump
+import JointDualEdge
+import JointDualSecond
+import JointDualSteps
+import JointSqrtClose
+import JointNearFactor
+import JointInputSignal
+import JointStackCells
+import JointStackPredict
+import JointStackShift
+import JointPlanSignal
+import JointRowEvents
+import JointSeedTransfer
+import JointTrackUniform
+import JointSecondOrder
+import JointPlanScores
+import JointLowerFixed
+import JointLower
+import JointWalk
+import JointDualUniform
+import JointChord
+import JointDualWeight
+import JointDualEnergy
+import JointDualCompare
+import JointDualLast
+import JointEdgeWalk
+import JointUpperInner
+import JointPersistentShift
+import JointConvex
+import JointSampleTheorems
 #print axioms Lloyd.Face.Axis.κcont
 #print axioms Lloyd.Face.Axis.κderiv
 #print axioms Lloyd.Face.Axis.κidentity
@@ -1654,3 +1746,865 @@ import JointInitialJump
 #print axioms Lloyd.Soft.positive
 #print axioms Lloyd.Soft.to_one
 #print axioms Lloyd.Soft.to_zero
+#print axioms Access.Exposure.Good.mono
+#print axioms Access.Plan.lefts_uniform
+#print axioms Access.Plan.transfer
+#print axioms Lloyd.Joint.Algorithm.run_ofProcedure
+#print axioms Lloyd.Joint.K_back
+#print axioms Lloyd.Joint.K_strict
+#print axioms Lloyd.Joint.K_strong
+#print axioms Lloyd.Joint.K_uniform
+#print axioms Lloyd.Joint.Region.list
+#print axioms Lloyd.Joint.Region.persistent
+#print axioms Lloyd.Joint.Region.psd
+#print axioms Lloyd.Joint.Region.reading
+#print axioms Lloyd.Joint.Region.wide
+#print axioms Lloyd.Joint.Stack.cov_mono
+#print axioms Lloyd.Joint.Stack.cov_schedule
+#print axioms Lloyd.Joint.Stack.cov_step
+#print axioms Lloyd.Joint.Stack.displacement
+#print axioms Lloyd.Joint.Stack.gram_abs
+#print axioms Lloyd.Joint.Stack.inc_bound
+#print axioms Lloyd.Joint.Stack.inc_gram
+#print axioms Lloyd.Joint.Stack.inc_integrable
+#print axioms Lloyd.Joint.Stack.inc_known
+#print axioms Lloyd.Joint.Stack.inc_last
+#print axioms Lloyd.Joint.Stack.inc_meas
+#print axioms Lloyd.Joint.Stack.inc_phase_integrable
+#print axioms Lloyd.Joint.Stack.inc_pre
+#print axioms Lloyd.Joint.Stack.inner_coords
+#print axioms Lloyd.Joint.Stack.lane_mul
+#print axioms Lloyd.Joint.Stack.lane_sum
+#print axioms Lloyd.Joint.Stack.part_known
+#print axioms Lloyd.Joint.Stack.part_meas
+#print axioms Lloyd.Joint.Stack.part_signal
+#print axioms Lloyd.Joint.Stack.pre_bound
+#print axioms Lloyd.Joint.Stack.pre_gram
+#print axioms Lloyd.Joint.Stack.pre_integrable
+#print axioms Lloyd.Joint.Stack.pre_last
+#print axioms Lloyd.Joint.Stack.pre_meas
+#print axioms Lloyd.Joint.Stack.range_cut
+#print axioms Lloyd.Joint.Stack.shift_delayed
+#print axioms Lloyd.Joint.Stack.shift_dot
+#print axioms Lloyd.Joint.Stack.shift_energy
+#print axioms Lloyd.Joint.Stack.shift_gain
+#print axioms Lloyd.Joint.Stack.shift_meas
+#print axioms Lloyd.Joint.Stack.shift_memLp
+#print axioms Lloyd.Joint.Stack.span_coeffs
+#print axioms Lloyd.Joint.Stack.stack_dot
+#print axioms Lloyd.Joint.Stack.stack_lane
+#print axioms Lloyd.Joint.Stack.stack_step
+#print axioms Lloyd.Joint.Stack.sum_cells
+#print axioms Lloyd.Joint.Trial.Persistent.diag
+#print axioms Lloyd.Joint.Trial.Persistent.lift
+#print axioms Lloyd.Joint.Trial.Persistent.near
+#print axioms Lloyd.Joint.Trial.Persistent.psd
+#print axioms Lloyd.Joint.Trial.Persistent.sym
+#print axioms Lloyd.Joint.Trial.Quad.Below.mix
+#print axioms Lloyd.Joint.Trial.Quad.Below.of_persistent
+#print axioms Lloyd.Joint.Trial.Quad.Best.back_reach
+#print axioms Lloyd.Joint.Trial.Quad.Best.close
+#print axioms Lloyd.Joint.Trial.Quad.Best.compare
+#print axioms Lloyd.Joint.Trial.Quad.Best.cur_apply
+#print axioms Lloyd.Joint.Trial.Quad.Best.cur_eq
+#print axioms Lloyd.Joint.Trial.Quad.Best.cur_last
+#print axioms Lloyd.Joint.Trial.Quad.Best.cur_sym
+#print axioms Lloyd.Joint.Trial.Quad.Best.edge_first
+#print axioms Lloyd.Joint.Trial.Quad.Best.edge_next
+#print axioms Lloyd.Joint.Trial.Quad.Best.first_edge
+#print axioms Lloyd.Joint.Trial.Quad.Best.first_mul
+#print axioms Lloyd.Joint.Trial.Quad.Best.flow_eq
+#print axioms Lloyd.Joint.Trial.Quad.Best.gap_apply
+#print axioms Lloyd.Joint.Trial.Quad.Best.incr_mul
+#print axioms Lloyd.Joint.Trial.Quad.Best.initial
+#print axioms Lloyd.Joint.Trial.Quad.Best.inv_sym
+#print axioms Lloyd.Joint.Trial.Quad.Best.last_gap
+#print axioms Lloyd.Joint.Trial.Quad.Best.last_inside
+#print axioms Lloyd.Joint.Trial.Quad.Best.missing
+#print axioms Lloyd.Joint.Trial.Quad.Best.next_edge
+#print axioms Lloyd.Joint.Trial.Quad.Best.path
+#print axioms Lloyd.Joint.Trial.Quad.Best.path_eq
+#print axioms Lloyd.Joint.Trial.Quad.Best.plan
+#print axioms Lloyd.Joint.Trial.Quad.Best.rate_le
+#print axioms Lloyd.Joint.Trial.Quad.Best.rate_total
+#print axioms Lloyd.Joint.Trial.Quad.Best.reach_bound
+#print axioms Lloyd.Joint.Trial.Quad.Best.reach_diag
+#print axioms Lloyd.Joint.Trial.Quad.Best.reach_nn
+#print axioms Lloyd.Joint.Trial.Quad.Best.rest_cap
+#print axioms Lloyd.Joint.Trial.Quad.Best.rest_nn
+#print axioms Lloyd.Joint.Trial.Quad.Best.rest_sq
+#print axioms Lloyd.Joint.Trial.Quad.Best.rest_sum
+#print axioms Lloyd.Joint.Trial.Quad.Best.rest_term
+#print axioms Lloyd.Joint.Trial.Quad.Best.second
+#print axioms Lloyd.Joint.Trial.Quad.Best.step_gap
+#print axioms Lloyd.Joint.Trial.Quad.Best.term_nn
+#print axioms Lloyd.Joint.Trial.Quad.Best.test_down
+#print axioms Lloyd.Joint.Trial.Quad.Best.test_up
+#print axioms Lloyd.Joint.Trial.Quad.Best.walk
+#print axioms Lloyd.Joint.Trial.Quad.Best.weights
+#print axioms Lloyd.Joint.Trial.Quad.Feas.base
+#print axioms Lloyd.Joint.Trial.Quad.Feas.bound
+#print axioms Lloyd.Joint.Trial.Quad.Feas.change
+#print axioms Lloyd.Joint.Trial.Quad.Feas.const
+#print axioms Lloyd.Joint.Trial.Quad.Feas.cur_mono
+#print axioms Lloyd.Joint.Trial.Quad.Feas.cur_nn
+#print axioms Lloyd.Joint.Trial.Quad.Feas.cur_trace
+#print axioms Lloyd.Joint.Trial.Quad.Feas.incr
+#print axioms Lloyd.Joint.Trial.Quad.Feas.inv_drop
+#print axioms Lloyd.Joint.Trial.Quad.Feas.le
+#print axioms Lloyd.Joint.Trial.Quad.Feas.mix
+#print axioms Lloyd.Joint.Trial.Quad.Feas.nn
+#print axioms Lloyd.Joint.Trial.Quad.Feas.prec_capsule
+#print axioms Lloyd.Joint.Trial.Quad.Feas.prec_pos
+#print axioms Lloyd.Joint.Trial.Quad.Feas.reach_feas
+#print axioms Lloyd.Joint.Trial.Quad.Feas.reach_herm
+#print axioms Lloyd.Joint.Trial.Quad.Feas.reach_last
+#print axioms Lloyd.Joint.Trial.Quad.Feas.reach_le
+#print axioms Lloyd.Joint.Trial.Quad.Feas.reach_mono
+#print axioms Lloyd.Joint.Trial.Quad.Feas.reach_mono'
+#print axioms Lloyd.Joint.Trial.Quad.Feas.reach_step
+#print axioms Lloyd.Joint.Trial.Quad.Feas.step
+#print axioms Lloyd.Joint.Trial.Quad.G_wt
+#print axioms Lloyd.Joint.Trial.Quad.Kmat_mono
+#print axioms Lloyd.Joint.Trial.Quad.Kmat_nn
+#print axioms Lloyd.Joint.Trial.Quad.Kmat_zero
+#print axioms Lloyd.Joint.Trial.Quad.PosDef.unit
+#print axioms Lloyd.Joint.Trial.Quad.PosDef_mono
+#print axioms Lloyd.Joint.Trial.Quad.abel_last
+#print axioms Lloyd.Joint.Trial.Quad.abel_swap
+#print axioms Lloyd.Joint.Trial.Quad.average
+#print axioms Lloyd.Joint.Trial.Quad.bend_ne
+#print axioms Lloyd.Joint.Trial.Quad.bend_self
+#print axioms Lloyd.Joint.Trial.Quad.best_exists
+#print axioms Lloyd.Joint.Trial.Quad.best_uniform
+#print axioms Lloyd.Joint.Trial.Quad.bil_dot
+#print axioms Lloyd.Joint.Trial.Quad.box_compact
+#print axioms Lloyd.Joint.Trial.Quad.bump_eq
+#print axioms Lloyd.Joint.Trial.Quad.bump_psd
+#print axioms Lloyd.Joint.Trial.Quad.capsule_compact
+#print axioms Lloyd.Joint.Trial.Quad.capsule_pos
+#print axioms Lloyd.Joint.Trial.Quad.chord_walk
+#print axioms Lloyd.Joint.Trial.Quad.coef_block
+#print axioms Lloyd.Joint.Trial.Quad.coef_nn
+#print axioms Lloyd.Joint.Trial.Quad.coef_split
+#print axioms Lloyd.Joint.Trial.Quad.coercive
+#print axioms Lloyd.Joint.Trial.Quad.compact_ultra
+#print axioms Lloyd.Joint.Trial.Quad.corr_bound
+#print axioms Lloyd.Joint.Trial.Quad.cross_sum
+#print axioms Lloyd.Joint.Trial.Quad.curD_herm
+#print axioms Lloyd.Joint.Trial.Quad.curD_zero
+#print axioms Lloyd.Joint.Trial.Quad.cur_bend
+#print axioms Lloyd.Joint.Trial.Quad.cur_limit
+#print axioms Lloyd.Joint.Trial.Quad.cur_line
+#print axioms Lloyd.Joint.Trial.Quad.curve_nn
+#print axioms Lloyd.Joint.Trial.Quad.det_limit
+#print axioms Lloyd.Joint.Trial.Quad.diag_swap
+#print axioms Lloyd.Joint.Trial.Quad.diffG_range
+#print axioms Lloyd.Joint.Trial.Quad.dual_floor
+#print axioms Lloyd.Joint.Trial.Quad.dual_limit
+#print axioms Lloyd.Joint.Trial.Quad.dual_scale
+#print axioms Lloyd.Joint.Trial.Quad.edge_small
+#print axioms Lloyd.Joint.Trial.Quad.edge_walk
+#print axioms Lloyd.Joint.Trial.Quad.eigen_cap
+#print axioms Lloyd.Joint.Trial.Quad.entry_trace
+#print axioms Lloyd.Joint.Trial.Quad.feat_inner
+#print axioms Lloyd.Joint.Trial.Quad.floor
+#print axioms Lloyd.Joint.Trial.Quad.form_cap
+#print axioms Lloyd.Joint.Trial.Quad.herm_of_le
+#print axioms Lloyd.Joint.Trial.Quad.herm_smul
+#print axioms Lloyd.Joint.Trial.Quad.inv_anti
+#print axioms Lloyd.Joint.Trial.Quad.inv_step
+#print axioms Lloyd.Joint.Trial.Quad.inv_sub
+#print axioms Lloyd.Joint.Trial.Quad.inv_wt
+#print axioms Lloyd.Joint.Trial.Quad.inverse_bound
+#print axioms Lloyd.Joint.Trial.Quad.inverse_floor
+#print axioms Lloyd.Joint.Trial.Quad.jump_dual
+#print axioms Lloyd.Joint.Trial.Quad.layer_le
+#print axioms Lloyd.Joint.Trial.Quad.line_pos
+#print axioms Lloyd.Joint.Trial.Quad.log_deriv
+#print axioms Lloyd.Joint.Trial.Quad.logdet_bounds
+#print axioms Lloyd.Joint.Trial.Quad.logdet_mono
+#print axioms Lloyd.Joint.Trial.Quad.logdet_trace
+#print axioms Lloyd.Joint.Trial.Quad.matDeriv_const
+#print axioms Lloyd.Joint.Trial.Quad.mul_entry
+#print axioms Lloyd.Joint.Trial.Quad.nonneg_psd
+#print axioms Lloyd.Joint.Trial.Quad.paths_compact
+#print axioms Lloyd.Joint.Trial.Quad.pos_near
+#print axioms Lloyd.Joint.Trial.Quad.prec_bend
+#print axioms Lloyd.Joint.Trial.Quad.prec_bend_later
+#print axioms Lloyd.Joint.Trial.Quad.prec_congr
+#print axioms Lloyd.Joint.Trial.Quad.prec_const
+#print axioms Lloyd.Joint.Trial.Quad.prec_deriv
+#print axioms Lloyd.Joint.Trial.Quad.prec_limit
+#print axioms Lloyd.Joint.Trial.Quad.prec_line
+#print axioms Lloyd.Joint.Trial.Quad.prec_succ
+#print axioms Lloyd.Joint.Trial.Quad.prec_zero
+#print axioms Lloyd.Joint.Trial.Quad.psd_closed
+#print axioms Lloyd.Joint.Trial.Quad.psi_le
+#print axioms Lloyd.Joint.Trial.Quad.psumD_zero
+#print axioms Lloyd.Joint.Trial.Quad.psum_le
+#print axioms Lloyd.Joint.Trial.Quad.psum_nn
+#print axioms Lloyd.Joint.Trial.Quad.quad_gap
+#print axioms Lloyd.Joint.Trial.Quad.quad_le
+#print axioms Lloyd.Joint.Trial.Quad.quadratic_mono
+#print axioms Lloyd.Joint.Trial.Quad.quadratic_scale
+#print axioms Lloyd.Joint.Trial.Quad.region_inner
+#print axioms Lloyd.Joint.Trial.Quad.regroup
+#print axioms Lloyd.Joint.Trial.Quad.rest_small
+#print axioms Lloyd.Joint.Trial.Quad.rolle_dual
+#print axioms Lloyd.Joint.Trial.Quad.root_close
+#print axioms Lloyd.Joint.Trial.Quad.root_mul
+#print axioms Lloyd.Joint.Trial.Quad.sand_nn
+#print axioms Lloyd.Joint.Trial.Quad.sand_trace
+#print axioms Lloyd.Joint.Trial.Quad.scaleK_le
+#print axioms Lloyd.Joint.Trial.Quad.simplex_compact
+#print axioms Lloyd.Joint.Trial.Quad.simplex_le
+#print axioms Lloyd.Joint.Trial.Quad.slope_nn
+#print axioms Lloyd.Joint.Trial.Quad.small_steps
+#print axioms Lloyd.Joint.Trial.Quad.sublevel_capsule
+#print axioms Lloyd.Joint.Trial.Quad.sum_coef
+#print axioms Lloyd.Joint.Trial.Quad.tail_herm
+#print axioms Lloyd.Joint.Trial.Quad.tail_last
+#print axioms Lloyd.Joint.Trial.Quad.tail_step
+#print axioms Lloyd.Joint.Trial.Quad.theta_eq
+#print axioms Lloyd.Joint.Trial.Quad.total_deriv
+#print axioms Lloyd.Joint.Trial.Quad.trace_cap
+#print axioms Lloyd.Joint.Trial.Quad.trace_end
+#print axioms Lloyd.Joint.Trial.Quad.trace_le
+#print axioms Lloyd.Joint.Trial.Quad.trace_limit
+#print axioms Lloyd.Joint.Trial.Quad.trace_mono
+#print axioms Lloyd.Joint.Trial.Quad.trace_mono_left
+#print axioms Lloyd.Joint.Trial.Quad.trace_mul_le
+#print axioms Lloyd.Joint.Trial.Quad.trace_nn
+#print axioms Lloyd.Joint.Trial.Quad.trace_sq
+#print axioms Lloyd.Joint.Trial.Quad.value_congr
+#print axioms Lloyd.Joint.Trial.Quad.value_const
+#print axioms Lloyd.Joint.Trial.Quad.value_deriv
+#print axioms Lloyd.Joint.Trial.Quad.value_limit
+#print axioms Lloyd.Joint.Trial.Quad.value_lower
+#print axioms Lloyd.Joint.Trial.Quad.weight_term
+#print axioms Lloyd.Joint.Trial.Quad.wt_eq
+#print axioms Lloyd.Joint.Trial.Quad.wt_herm
+#print axioms Lloyd.Joint.Trial.Quad.wt_inv
+#print axioms Lloyd.Joint.Trial.Quad.wt_mono
+#print axioms Lloyd.Joint.Trial.Quad.wt_nn
+#print axioms Lloyd.Joint.Trial.Quad.wt_sub
+#print axioms Lloyd.Joint.Trial.Quad.wt_zero
+#print axioms Lloyd.Joint.Trial.achieves_lift
+#print axioms Lloyd.Joint.Trial.fresh
+#print axioms Lloyd.Joint.Trial.region_of_below
+#print axioms Lloyd.Joint.Trial.region_of_persistent
+#print axioms Lloyd.Joint.Walk.blocks
+#print axioms Lloyd.Joint.Walk.jump
+#print axioms Lloyd.Joint.Walk.refl
+#print axioms Lloyd.Joint.Walk.trans
+#print axioms Lloyd.Joint.back_K
+#print axioms Lloyd.Joint.back_bound
+#print axioms Lloyd.Joint.back_cont
+#print axioms Lloyd.Joint.back_deriv
+#print axioms Lloyd.Joint.best_score
+#print axioms Lloyd.Joint.curvature
+#print axioms Lloyd.Joint.dot_inner
+#print axioms Lloyd.Joint.even_steps
+#print axioms Lloyd.Joint.fill_score
+#print axioms Lloyd.Joint.fixed_algorithm
+#print axioms Lloyd.Joint.frame_inner
+#print axioms Lloyd.Joint.good_length
+#print axioms Lloyd.Joint.gram_left
+#print axioms Lloyd.Joint.gram_right
+#print axioms Lloyd.Joint.input_signal
+#print axioms Lloyd.Joint.ip_abs
+#print axioms Lloyd.Joint.length_variation
+#print axioms Lloyd.Joint.limited_products
+#print axioms Lloyd.Joint.lower
+#print axioms Lloyd.Joint.mscore_meas
+#print axioms Lloyd.Joint.near_factor
+#print axioms Lloyd.Joint.ofProcedure_gram
+#print axioms Lloyd.Joint.optimal_angles
+#print axioms Lloyd.Joint.optimal_construction
+#print axioms Lloyd.Joint.optimal_rounding
+#print axioms Lloyd.Joint.phase_support
+#print axioms Lloyd.Joint.place
+#print axioms Lloyd.Joint.planSignal_int
+#print axioms Lloyd.Joint.planSignal_meas
+#print axioms Lloyd.Joint.planSignal_prob
+#print axioms Lloyd.Joint.plan_scores
+#print axioms Lloyd.Joint.plan_signal
+#print axioms Lloyd.Joint.psi_K
+#print axioms Lloyd.Joint.psi_cont
+#print axioms Lloyd.Joint.psi_deriv
+#print axioms Lloyd.Joint.psi_nn
+#print axioms Lloyd.Joint.psi_zero
+#print axioms Lloyd.Joint.quad_expand
+#print axioms Lloyd.Joint.reading_abs
+#print axioms Lloyd.Joint.reading_sq
+#print axioms Lloyd.Joint.regime_exists
+#print axioms Lloyd.Joint.region_convex
+#print axioms Lloyd.Joint.row_mgf_abs
+#print axioms Lloyd.Joint.row_tail
+#print axioms Lloyd.Joint.rows_law
+#print axioms Lloyd.Joint.rows_meas
+#print axioms Lloyd.Joint.scaleK_half
+#print axioms Lloyd.Joint.score_mscore
+#print axioms Lloyd.Joint.second_order
+#print axioms Lloyd.Joint.seedless
+#print axioms Lloyd.Joint.seen_split
+#print axioms Lloyd.Joint.simultaneous_gains
+#print axioms Lloyd.Joint.size_matters
+#print axioms Lloyd.Joint.slopeK_uniform
+#print axioms Lloyd.Joint.splice_at
+#print axioms Lloyd.Joint.splice_gt
+#print axioms Lloyd.Joint.splice_lt
+#print axioms Lloyd.Joint.upper
+#print axioms Lloyd.Joint.widen_inner
+#print axioms Lloyd.Joint.young
+#print axioms Access.Design.Selection.append
+#print axioms Access.Design.Selection.cover
+#print axioms Access.Design.Selection.entry
+#print axioms Access.Design.Selection.exhaust
+#print axioms Access.Design.Selection.loss
+#print axioms Access.Design.Selection.next
+#print axioms Access.Design.Selection.old
+#print axioms Access.Design.Selection.rem_mem
+#print axioms Access.Design.ample
+#print axioms Access.Design.conditional
+#print axioms Access.Design.construct
+#print axioms Access.Design.decomposition
+#print axioms Access.Design.defect
+#print axioms Access.Design.defect_le
+#print axioms Access.Design.enlargedProjection
+#print axioms Access.Design.fill
+#print axioms Access.Design.inner_spent
+#print axioms Access.Design.ortho
+#print axioms Access.Design.predictable
+#print axioms Access.Design.project
+#print axioms Access.Design.realize
+#print axioms Access.Design.realize_le
+#print axioms Access.Design.recover
+#print axioms Access.Design.represent
+#print axioms Access.Design.seed
+#print axioms Access.Design.spare
+#print axioms Access.Design.spent_apply
+#print axioms Access.Design.stack_sq
+#print axioms Access.Design.unchanged
+#print axioms Access.Exposure.A_img
+#print axioms Access.Exposure.A_lft
+#print axioms Access.Exposure.A_mul
+#print axioms Access.Exposure.A_mul'
+#print axioms Access.Exposure.C_mul
+#print axioms Access.Exposure.C_rgt
+#print axioms Access.Exposure.Closed.mulVec_eq_zero
+#print axioms Access.Exposure.Fits.left
+#print axioms Access.Exposure.Fits.right
+#print axioms Access.Exposure.Frame0.sq_sum
+#print axioms Access.Exposure.Frame0.sq_sum_le
+#print axioms Access.Exposure.K_rgt
+#print axioms Access.Exposure.Query.closed_draw
+#print axioms Access.Exposure.Query.dir_new
+#print axioms Access.Exposure.Query.dir_unit
+#print axioms Access.Exposure.Query.draw_eq
+#print axioms Access.Exposure.Query.fresh_eq
+#print axioms Access.Exposure.Query.img_eq
+#print axioms Access.Exposure.Query.law
+#print axioms Access.Exposure.Query.left_new
+#print axioms Access.Exposure.Query.left_unit
+#print axioms Access.Exposure.Query.measurable_ask
+#print axioms Access.Exposure.Query.measurable_draw
+#print axioms Access.Exposure.Query.measurable_left
+#print axioms Access.Exposure.Query.measurable_right
+#print axioms Access.Exposure.Query.right_new
+#print axioms Access.Exposure.Query.right_unit
+#print axioms Access.Exposure.Query.valid_draw
+#print axioms Access.Exposure.Unit0.le_one
+#print axioms Access.Exposure.Unit0.smul_self
+#print axioms Access.Exposure.Valid.swap
+#print axioms Access.Exposure.ansL_eq
+#print axioms Access.Exposure.asked_left
+#print axioms Access.Exposure.asked_right
+#print axioms Access.Exposure.bad_col
+#print axioms Access.Exposure.bad_len
+#print axioms Access.Exposure.bad_stair
+#print axioms Access.Exposure.bad_test
+#print axioms Access.Exposure.card_separated
+#print axioms Access.Exposure.charFunDual_dot
+#print axioms Access.Exposure.char_gm
+#print axioms Access.Exposure.char_gv
+#print axioms Access.Exposure.char_gv_smul
+#print axioms Access.Exposure.chernoff_value
+#print axioms Access.Exposure.chi_lower
+#print axioms Access.Exposure.chi_upper
+#print axioms Access.Exposure.closed_sim
+#print axioms Access.Exposure.column_tail
+#print axioms Access.Exposure.comb_mesh
+#print axioms Access.Exposure.comb_restrict
+#print axioms Access.Exposure.continuous_char
+#print axioms Access.Exposure.continuous_vec_char
+#print axioms Access.Exposure.cos_gauss
+#print axioms Access.Exposure.cos_lip
+#print axioms Access.Exposure.dot_self_nonneg
+#print axioms Access.Exposure.dual_eq_dot
+#print axioms Access.Exposure.exists_mesh
+#print axioms Access.Exposure.exists_net
+#print axioms Access.Exposure.exp_budget
+#print axioms Access.Exposure.exp_half_lip
+#print axioms Access.Exposure.ext_char
+#print axioms Access.Exposure.ext_vec
+#print axioms Access.Exposure.fail_mesh
+#print axioms Access.Exposure.fill_swap
+#print axioms Access.Exposure.fits_fill
+#print axioms Access.Exposure.fits_sim
+#print axioms Access.Exposure.frame_lft
+#print axioms Access.Exposure.frame_rgt
+#print axioms Access.Exposure.gap_lip
+#print axioms Access.Exposure.gap_tail
+#print axioms Access.Exposure.glue_ge
+#print axioms Access.Exposure.glue_law
+#print axioms Access.Exposure.glue_lt
+#print axioms Access.Exposure.good_event
+#print axioms Access.Exposure.gram_mulVec
+#print axioms Access.Exposure.hoeffding_gv
+#print axioms Access.Exposure.img_eq
+#print axioms Access.Exposure.inside_tail
+#print axioms Access.Exposure.instIsProbabilityMeasureForallForallRealGm
+#print axioms Access.Exposure.instIsProbabilityMeasureForallNatProdForallRealNoise
+#print axioms Access.Exposure.instIsProbabilityMeasureForallRealGv
+#print axioms Access.Exposure.instIsProbabilityMeasureMatrixRealGmat
+#print axioms Access.Exposure.integrable_exp_dot
+#print axioms Access.Exposure.integrable_exp_linear
+#print axioms Access.Exposure.integral_exp_dot
+#print axioms Access.Exposure.integral_exp_linear
+#print axioms Access.Exposure.integral_exp_sq
+#print axioms Access.Exposure.known_mulVec
+#print axioms Access.Exposure.known_self
+#print axioms Access.Exposure.law_left
+#print axioms Access.Exposure.law_right
+#print axioms Access.Exposure.law_sim_noise
+#print axioms Access.Exposure.law_sum
+#print axioms Access.Exposure.len_nonneg
+#print axioms Access.Exposure.len_sq
+#print axioms Access.Exposure.lft_congr
+#print axioms Access.Exposure.lft_img
+#print axioms Access.Exposure.lft_orthogonal
+#print axioms Access.Exposure.lft_unit
+#print axioms Access.Exposure.linearize
+#print axioms Access.Exposure.lintegral_exp_dot
+#print axioms Access.Exposure.lintegral_exp_linear
+#print axioms Access.Exposure.lintegral_exp_predictable
+#print axioms Access.Exposure.lintegral_glue
+#print axioms Access.Exposure.map_prod_congr
+#print axioms Access.Exposure.markov_exp
+#print axioms Access.Exposure.measurable_ansL
+#print axioms Access.Exposure.measurable_ansR
+#print axioms Access.Exposure.measurable_dot
+#print axioms Access.Exposure.measurable_entry
+#print axioms Access.Exposure.measurable_ext0
+#print axioms Access.Exposure.measurable_fill
+#print axioms Access.Exposure.measurable_fill'
+#print axioms Access.Exposure.measurable_glue
+#print axioms Access.Exposure.measurable_lft
+#print axioms Access.Exposure.measurable_madd
+#print axioms Access.Exposure.measurable_matrix
+#print axioms Access.Exposure.measurable_mmul
+#print axioms Access.Exposure.measurable_msub
+#print axioms Access.Exposure.measurable_mtrans
+#print axioms Access.Exposure.measurable_mvec
+#print axioms Access.Exposure.measurable_nrm
+#print axioms Access.Exposure.measurable_putL
+#print axioms Access.Exposure.measurable_putR
+#print axioms Access.Exposure.measurable_rgt
+#print axioms Access.Exposure.measurable_run
+#print axioms Access.Exposure.measurable_sim
+#print axioms Access.Exposure.measurable_vmv
+#print axioms Access.Exposure.measure_glue_le
+#print axioms Access.Exposure.mesh_union
+#print axioms Access.Exposure.moment_of_linear
+#print axioms Access.Exposure.nat_le_two_pow
+#print axioms Access.Exposure.noise_fst
+#print axioms Access.Exposure.noise_snd
+#print axioms Access.Exposure.norm_cut
+#print axioms Access.Exposure.norm_cut_sub_pad
+#print axioms Access.Exposure.norm_toLp_sq
+#print axioms Access.Exposure.nrm_scale
+#print axioms Access.Exposure.nrm_unit
+#print axioms Access.Exposure.opNorm_net
+#print axioms Access.Exposure.orthogonal_of_new
+#print axioms Access.Exposure.pad_apply
+#print axioms Access.Exposure.past_test
+#print axioms Access.Exposure.proj_nrm
+#print axioms Access.Exposure.putL_eq
+#print axioms Access.Exposure.range_ite
+#print axioms Access.Exposure.rate_pos
+#print axioms Access.Exposure.real_to_enn
+#print axioms Access.Exposure.resample_left
+#print axioms Access.Exposure.resample_right
+#print axioms Access.Exposure.reveal_left
+#print axioms Access.Exposure.reveal_right
+#print axioms Access.Exposure.rgt_congr
+#print axioms Access.Exposure.rgt_orthogonal
+#print axioms Access.Exposure.rgt_unit
+#print axioms Access.Exposure.row_tail_lower
+#print axioms Access.Exposure.row_tail_upper
+#print axioms Access.Exposure.run_joint
+#print axioms Access.Exposure.run_law
+#print axioms Access.Exposure.sim_A
+#print axioms Access.Exposure.sim_C
+#print axioms Access.Exposure.sim_K
+#print axioms Access.Exposure.sim_congr
+#print axioms Access.Exposure.sim_eq
+#print axioms Access.Exposure.sq_restrict
+#print axioms Access.Exposure.sqrt_two_pow_le
+#print axioms Access.Exposure.stair_eq
+#print axioms Access.Exposure.stair_linear
+#print axioms Access.Exposure.stair_tail
+#print axioms Access.Exposure.sub_vmv
+#print axioms Access.Exposure.sum_abs_le
+#print axioms Access.Exposure.sum_abs_sq_sub
+#print axioms Access.Exposure.sum_ext0
+#print axioms Access.Exposure.sum_pad
+#print axioms Access.Exposure.swap_swap
+#print axioms Access.Exposure.valid_putL
+#print axioms Access.Exposure.valid_putR
+#print axioms Access.Exposure.valid_sim
+#print axioms Access.Exposure.valid_zero
+#print axioms Access.Exposure.vecMul_right
+#print axioms Access.Exposure.vmv0
+#print axioms Access.Frame.build_law
+#print axioms Access.Frame.build_past
+#print axioms Access.Frame.build_preserving
+#print axioms Access.Frame.coeff_frame
+#print axioms Access.Frame.coeff_zero
+#print axioms Access.Frame.cuts_mono
+#print axioms Access.Frame.integral_build
+#print axioms Access.Frame.lipschitz_build
+#print axioms Access.Frame.measurable_build
+#print axioms Access.Frame.measurable_fun
+#print axioms Access.Frame.ortho_sq
+#print axioms Access.Frame.part_lower
+#print axioms Access.Frame.plan_near
+#print axioms Access.Frame.seen_ne
+#print axioms Access.Frame.smooth
+#print axioms Access.Frame.sum_build
+#print axioms Access.Frame.sum_part
+#print axioms Access.Frame.uniform_build
+#print axioms Access.Good.lin
+#print axioms Access.Narrow.dirs_zero
+#print axioms Access.Narrow.incr_congr
+#print axioms Access.Narrow.lefts_eq
+#print axioms Access.Narrow.measurable_lefts
+#print axioms Access.Narrow.measurable_right
+#print axioms Access.Narrow.output_eq
+#print axioms Access.Narrow.replies_dirs
+#print axioms Access.Narrow.rows_eq
+#print axioms Access.Nice.add
+#print axioms Access.Nice.cont
+#print axioms Access.Nice.memLp
+#print axioms Access.Nice.mono
+#print axioms Access.Nice.smul
+#print axioms Access.Plan.Track.follow
+#print axioms Access.Plan.Track.framed
+#print axioms Access.Plan.Track.output_near
+#print axioms Access.Plan.Track.rows_near
+#print axioms Access.Plan.Track.shed_small
+#print axioms Access.Plan.Track.small_scale
+#print axioms Access.Plan.Track.tame
+#print axioms Access.Plan.Typical.mono
+#print axioms Access.Plan.answer_left
+#print axioms Access.Plan.block_le
+#print axioms Access.Plan.column_mul
+#print axioms Access.Plan.combine_congr
+#print axioms Access.Plan.dirs_eq
+#print axioms Access.Plan.dirs_left
+#print axioms Access.Plan.dirs_right
+#print axioms Access.Plan.dot_axis
+#print axioms Access.Plan.fail_le
+#print axioms Access.Plan.finish_congr
+#print axioms Access.Plan.finish_orth
+#print axioms Access.Plan.idle_img
+#print axioms Access.Plan.idle_lft
+#print axioms Access.Plan.idle_rgt
+#print axioms Access.Plan.image_rows
+#print axioms Access.Plan.lefts_eq
+#print axioms Access.Plan.lft_eq
+#print axioms Access.Plan.measurableSet_typical
+#print axioms Access.Plan.measurable_column
+#print axioms Access.Plan.measurable_combine
+#print axioms Access.Plan.measurable_dirs
+#print axioms Access.Plan.measurable_finish
+#print axioms Access.Plan.measurable_lefts
+#print axioms Access.Plan.measurable_leftsOf
+#print axioms Access.Plan.measurable_rights
+#print axioms Access.Plan.measurable_rightsOf
+#print axioms Access.Plan.measurable_row
+#print axioms Access.Plan.measurable_rows
+#print axioms Access.Plan.memLp_row
+#print axioms Access.Plan.memLp_φ
+#print axioms Access.Plan.output_eq
+#print axioms Access.Plan.output_known
+#print axioms Access.Plan.output_uniform
+#print axioms Access.Plan.replies_dirs
+#print axioms Access.Plan.rgt_axis
+#print axioms Access.Plan.rgt_of_len
+#print axioms Access.Plan.rights_eq
+#print axioms Access.Plan.rows_congr
+#print axioms Access.Plan.rows_grow
+#print axioms Access.Plan.spare_orth
+#print axioms Access.Plan.succeeds
+#print axioms Access.Plan.sum_gram
+#print axioms Access.Plan.typical_prob
+#print axioms Access.Procedure.coeff_gram
+#print axioms Access.Procedure.coeff_unit
+#print axioms Access.Procedure.far_le
+#print axioms Access.Procedure.far_seed
+#print axioms Access.Procedure.frame_known
+#print axioms Access.Procedure.half_fst
+#print axioms Access.Procedure.known_block
+#print axioms Access.Procedure.lft_first
+#print axioms Access.Procedure.machine_eq
+#print axioms Access.Procedure.measurableSet_fitted
+#print axioms Access.Procedure.measurable_ahead
+#print axioms Access.Procedure.measurable_behind
+#print axioms Access.Procedure.measurable_half
+#print axioms Access.Procedure.measurable_output
+#print axioms Access.Procedure.measurable_replies
+#print axioms Access.Procedure.measurable_update
+#print axioms Access.Procedure.mul_fits
+#print axioms Access.Procedure.output_fill
+#print axioms Access.Procedure.output_rows
+#print axioms Access.Procedure.persist
+#print axioms Access.Procedure.replies_fst
+#print axioms Access.Procedure.replies_snd
+#print axioms Access.Procedure.tmul_fits
+#print axioms Access.Schedule.le_one
+#print axioms Access.Schedule.nonneg
+#print axioms Access.Schedule.sum
+#print axioms Access.Small.add
+#print axioms Access.Small.congr
+#print axioms Access.Small.neg
+#print axioms Access.Small.smul
+#print axioms Access.Small.sub
+#print axioms Access.Small.sum
+#print axioms Access.Small.tame
+#print axioms Access.Tame.of_near
+#print axioms Access.Tame.smul_small
+#print axioms Access.W2_le
+#print axioms Access.W2_le_cost
+#print axioms Access.W2_map_le
+#print axioms Access.W2_rowLaw
+#print axioms Access.W2_self
+#print axioms Access.W2_tendsto
+#print axioms Access.W2_triangle
+#print axioms Access.approx_frame
+#print axioms Access.average_ae
+#print axioms Access.average_prob
+#print axioms Access.before_le
+#print axioms Access.before_mono
+#print axioms Access.blend_law
+#print axioms Access.block_rows
+#print axioms Access.blocks_all
+#print axioms Access.blocks_gt
+#print axioms Access.blocks_lt
+#print axioms Access.cells_bound
+#print axioms Access.cells_disp
+#print axioms Access.cells_incr
+#print axioms Access.cells_late
+#print axioms Access.cells_near
+#print axioms Access.cells_near_out
+#print axioms Access.cells_test
+#print axioms Access.chain_apply
+#print axioms Access.chain_of_lt
+#print axioms Access.char_gauss
+#print axioms Access.char_prod_add
+#print axioms Access.char_split
+#print axioms Access.chrono
+#print axioms Access.coef_eq
+#print axioms Access.coef_sq
+#print axioms Access.compact_approx
+#print axioms Access.complete_coupling
+#print axioms Access.condExp_best
+#print axioms Access.continuous_cut
+#print axioms Access.continuous_probe
+#print axioms Access.cross
+#print axioms Access.cut_all
+#print axioms Access.cut_cases
+#print axioms Access.cut_succ
+#print axioms Access.cut_zero
+#print axioms Access.data_law
+#print axioms Access.delay_of_predictor
+#print axioms Access.delay_rows
+#print axioms Access.delayed_rows
+#print axioms Access.disp_dist
+#print axioms Access.distW2_closure
+#print axioms Access.distW2_le
+#print axioms Access.distW2_singleton
+#print axioms Access.distW2_triangle
+#print axioms Access.dot_add_le
+#print axioms Access.dot_blocks
+#print axioms Access.dot_nonneg'
+#print axioms Access.dot_smul_sum
+#print axioms Access.dot_sq_le
+#print axioms Access.dot_sub_le
+#print axioms Access.elen_add_le
+#print axioms Access.elen_sq
+#print axioms Access.empirical_ae
+#print axioms Access.empirical_prob
+#print axioms Access.entry_le
+#print axioms Access.eq_of_before
+#print axioms Access.eq_of_comap
+#print axioms Access.eq_of_quad
+#print axioms Access.escape
+#print axioms Access.exchange
+#print axioms Access.exists_cost
+#print axioms Access.far_of_near
+#print axioms Access.form_sq
+#print axioms Access.frame_contract
+#print axioms Access.frame_exists
+#print axioms Access.gain0
+#print axioms Access.gain1
+#print axioms Access.gain2
+#print axioms Access.gain3
+#print axioms Access.gain_last
+#print axioms Access.gain_mono
+#print axioms Access.gain_zero
+#print axioms Access.gauss_ext
+#print axioms Access.gauss_len
+#print axioms Access.gauss_memLp
+#print axioms Access.gauss_noise
+#print axioms Access.gauss_sq
+#print axioms Access.gauss_sum
+#print axioms Access.glue_cost
+#print axioms Access.gm_swap
+#print axioms Access.good_cell
+#print axioms Access.gram_entry
+#print axioms Access.gram_full
+#print axioms Access.gram_schedule
+#print axioms Access.grow_congr
+#print axioms Access.grow_fst
+#print axioms Access.grow_indep
+#print axioms Access.grow_law
+#print axioms Access.grow_snd
+#print axioms Access.gs_congr
+#print axioms Access.ico_sub
+#print axioms Access.img_unit
+#print axioms Access.incr_dist
+#print axioms Access.indep_of_tests
+#print axioms Access.inner_toLp
+#print axioms Access.instIsProbabilityMeasureDatumDatum
+#print axioms Access.instIsProbabilityMeasureForallFinElemRealUnitIntervalSeeds
+#print axioms Access.instIsProbabilityMeasureForallFinForallRealWhite
+#print axioms Access.instIsProbabilityMeasureForallFinRealGauss
+#print axioms Access.instIsProbabilityMeasureInputInputs
+#print axioms Access.integrable_len
+#print axioms Access.integral_len
+#print axioms Access.integral_len_le
+#print axioms Access.integral_parts
+#print axioms Access.integral_rows
+#print axioms Access.integral_unif
+#print axioms Access.ip_add_le
+#print axioms Access.ip_comm
+#print axioms Access.ip_near
+#print axioms Access.ip_nonneg
+#print axioms Access.ip_smul_self
+#print axioms Access.ip_sq_le
+#print axioms Access.ip_sub_left
+#print axioms Access.ip_sub_right
+#print axioms Access.ip_sum
+#print axioms Access.known_of_le
+#print axioms Access.late_weight
+#print axioms Access.len_smul_sum
+#print axioms Access.len_sum_le
+#print axioms Access.level_full
+#print axioms Access.level_le
+#print axioms Access.level_mono
+#print axioms Access.lft_lin
+#print axioms Access.limit_exists
+#print axioms Access.limit_loose
+#print axioms Access.linear_rows
+#print axioms Access.lipschitz_approx
+#print axioms Access.lt_level
+#print axioms Access.map_first
+#print axioms Access.marks
+#print axioms Access.measurableSet_far
+#print axioms Access.measurable_append
+#print axioms Access.measurable_before
+#print axioms Access.measurable_blend
+#print axioms Access.measurable_chain
+#print axioms Access.measurable_cut
+#print axioms Access.measurable_data
+#print axioms Access.measurable_disp
+#print axioms Access.measurable_elen
+#print axioms Access.measurable_grow
+#print axioms Access.measurable_gs
+#print axioms Access.measurable_incr
+#print axioms Access.measurable_len
+#print axioms Access.measurable_link
+#print axioms Access.measurable_out
+#print axioms Access.measurable_place
+#print axioms Access.measurable_scale
+#print axioms Access.memLp_coord
+#print axioms Access.memLp_disp
+#print axioms Access.memLp_dotProduct
+#print axioms Access.memLp_incr
+#print axioms Access.memLp_mark
+#print axioms Access.niceSpace_mono
+#print axioms Access.nice_dense
+#print axioms Access.nice_zero
+#print axioms Access.noise_columns
+#print axioms Access.norm_toLp_sq
+#print axioms Access.normalize
+#print axioms Access.outputs_prob
+#print axioms Access.partial_mono
+#print axioms Access.plan_exists
+#print axioms Access.products_near
+#print axioms Access.products_upper
+#print axioms Access.quad_close
+#print axioms Access.quad_gram
+#print axioms Access.ratio_bound
+#print axioms Access.replaced_close
+#print axioms Access.represent_rows
+#print axioms Access.residual_le
+#print axioms Access.roundOutputs_prob
+#print axioms Access.rounds_near
+#print axioms Access.rounds_upper
+#print axioms Access.rowLaw_prob
+#print axioms Access.rows_norm_sq
+#print axioms Access.samples_prob
+#print axioms Access.schedule_limit
+#print axioms Access.schedule_rows
+#print axioms Access.seed_events
+#print axioms Access.seed_law
+#print axioms Access.shift0
+#print axioms Access.shift1
+#print axioms Access.shift2
+#print axioms Access.shift3
+#print axioms Access.shift_known
+#print axioms Access.shift_last
+#print axioms Access.shift_mono
+#print axioms Access.shift_sq
+#print axioms Access.shift_zero
+#print axioms Access.shrink_schedule
+#print axioms Access.shrink_step
+#print axioms Access.small_ip
+#print axioms Access.small_mass
+#print axioms Access.small_of_le
+#print axioms Access.small_zero
+#print axioms Access.square_rows
+#print axioms Access.start_le_first
+#print axioms Access.start_mono
+#print axioms Access.subset_closureW2
+#print axioms Access.sum_ae
+#print axioms Access.sum_aux
+#print axioms Access.sum_dite_range
+#print axioms Access.sum_inputs
+#print axioms Access.sum_level
+#print axioms Access.sum_skip
+#print axioms Access.sum_sq_lin
+#print axioms Access.tail_sq
+#print axioms Access.tame_of_tendsto
+#print axioms Access.tighten
+#print axioms Access.unif_prob
+#print axioms Access.uniform_sq
+#print axioms Access.uniform_sum
+#print axioms Access.weak_coupling
+#print axioms Access.weak_le
+#print axioms Access.weighted_coupling
+#print axioms Access.zero_outer
