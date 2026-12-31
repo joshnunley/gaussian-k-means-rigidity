@@ -374,3 +374,13 @@ JointUpperInner.lean
 JointPersistentShift.lean
 JointConvex.lean
 JointSampleTheorems.lean
+JointSpread.lean
+JointEnergy.lean
+JointSettle.lean
+JointNear.lean
+JointTriple.lean
+JointTripleRegion.lean
+JointThreeFitsLower.lean
+JointSegment.lean
+JointThreeFitsUpper.lean
+JointThreeFits.lean

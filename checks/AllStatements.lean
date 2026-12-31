@@ -374,6 +374,17 @@ import JointUpperInner
 import JointPersistentShift
 import JointConvex
 import JointSampleTheorems
+import JointSpread
+import JointEnergy
+import JointSettle
+import JointNear
+import JointTriple
+import JointTripleRegion
+import JointThreeFitsLower
+import JointSegment
+import JointThreeFitsUpper
+import JointThreeFits
+
 #print axioms Lloyd.Face.Axis.κcont
 #print axioms Lloyd.Face.Axis.κderiv
 #print axioms Lloyd.Face.Axis.κidentity
@@ -2608,3 +2619,99 @@ import JointSampleTheorems
 #print axioms Access.weak_le
 #print axioms Access.weighted_coupling
 #print axioms Access.zero_outer
+#print axioms Lloyd.Joint.Blocks.apart_step
+#print axioms Lloyd.Joint.Blocks.damp_linear
+#print axioms Lloyd.Joint.Blocks.damp_nn
+#print axioms Lloyd.Joint.Blocks.energy_step
+#print axioms Lloyd.Joint.Blocks.fray_total
+#print axioms Lloyd.Joint.Blocks.near_energy
+#print axioms Lloyd.Joint.Blocks.self_step
+#print axioms Lloyd.Joint.Blocks.settle
+#print axioms Lloyd.Joint.Blocks.settled
+#print axioms Lloyd.Joint.Blocks.triple
+#print axioms Lloyd.Joint.Blocks.turn
+#print axioms Lloyd.Joint.FineRegion.region
+#print axioms Lloyd.Joint.FineWalk.blocks
+#print axioms Lloyd.Joint.FineWalk.refl
+#print axioms Lloyd.Joint.FineWalk.trans
+#print axioms Lloyd.Joint.K_above
+#print axioms Lloyd.Joint.K_abs
+#print axioms Lloyd.Joint.K_lower
+#print axioms Lloyd.Joint.K_order
+#print axioms Lloyd.Joint.K_self
+#print axioms Lloyd.Joint.K_top
+#print axioms Lloyd.Joint.Leads.trans
+#print axioms Lloyd.Joint.Region.fine
+#print axioms Lloyd.Joint.Trial.fine_of_persistent
+#print axioms Lloyd.Joint.Walk.fine
+#print axioms Lloyd.Joint.Walk.region
+#print axioms Lloyd.Joint.Walk.slide
+#print axioms Lloyd.Joint.apart_le
+#print axioms Lloyd.Joint.apart_le'
+#print axioms Lloyd.Joint.apart_move
+#print axioms Lloyd.Joint.apart_nn
+#print axioms Lloyd.Joint.arcsin_half
+#print axioms Lloyd.Joint.catch_up
+#print axioms Lloyd.Joint.clock_mono
+#print axioms Lloyd.Joint.clock_nn
+#print axioms Lloyd.Joint.clock_step
+#print axioms Lloyd.Joint.clock_sum
+#print axioms Lloyd.Joint.common
+#print axioms Lloyd.Joint.early_energy
+#print axioms Lloyd.Joint.equal_region
+#print axioms Lloyd.Joint.first_time
+#print axioms Lloyd.Joint.fray_nn
+#print axioms Lloyd.Joint.gain_turn
+#print axioms Lloyd.Joint.gap_clock
+#print axioms Lloyd.Joint.gap_mono
+#print axioms Lloyd.Joint.gap_nn
+#print axioms Lloyd.Joint.gap_split
+#print axioms Lloyd.Joint.gap_step
+#print axioms Lloyd.Joint.gap_zero
+#print axioms Lloyd.Joint.gram_diff
+#print axioms Lloyd.Joint.gram_jump
+#print axioms Lloyd.Joint.gram_split
+#print axioms Lloyd.Joint.gram_turn
+#print axioms Lloyd.Joint.inner_half
+#print axioms Lloyd.Joint.inverse_sum
+#print axioms Lloyd.Joint.mass_diff
+#print axioms Lloyd.Joint.near_gap
+#print axioms Lloyd.Joint.near_pair
+#print axioms Lloyd.Joint.near_skew
+#print axioms Lloyd.Joint.norm_turn
+#print axioms Lloyd.Joint.potential_left
+#print axioms Lloyd.Joint.potential_mono
+#print axioms Lloyd.Joint.ratio_linear
+#print axioms Lloyd.Joint.return_time
+#print axioms Lloyd.Joint.room_clock
+#print axioms Lloyd.Joint.room_drop
+#print axioms Lloyd.Joint.room_end
+#print axioms Lloyd.Joint.room_le
+#print axioms Lloyd.Joint.room_lip
+#print axioms Lloyd.Joint.room_nn
+#print axioms Lloyd.Joint.rows_gram
+#print axioms Lloyd.Joint.rows_pair
+#print axioms Lloyd.Joint.rows_plain
+#print axioms Lloyd.Joint.segment
+#print axioms Lloyd.Joint.segment_plain
+#print axioms Lloyd.Joint.self_loss
+#print axioms Lloyd.Joint.separate
+#print axioms Lloyd.Joint.side_case
+#print axioms Lloyd.Joint.slope_ratio
+#print axioms Lloyd.Joint.small_gap
+#print axioms Lloyd.Joint.small_skew
+#print axioms Lloyd.Joint.step_gain
+#print axioms Lloyd.Joint.step_sum
+#print axioms Lloyd.Joint.third_sum
+#print axioms Lloyd.Joint.three_fits_bound
+#print axioms Lloyd.Joint.three_fits_necessary
+#print axioms Lloyd.Joint.three_fits_sufficient
+#print axioms Lloyd.Joint.together
+#print axioms Lloyd.Joint.triangle_region
+#print axioms Lloyd.Joint.triple_agreement
+#print axioms Lloyd.Joint.triple_attained
+#print axioms Lloyd.Joint.triple_numbers
+#print axioms Lloyd.Joint.triple_region
+#print axioms Lloyd.Joint.two_times
+#print axioms Lloyd.Joint.upper_area
+#print axioms Lloyd.Joint.weighted_telescope

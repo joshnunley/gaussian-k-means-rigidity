@@ -3,7 +3,19 @@ import JointCompactUpper
 open Real Finset Matrix Filter Topology
 open scoped MatrixOrder RealInnerProductSpace
 noncomputable section
-namespace Lloyd.Joint.Trial.Quad
+namespace Lloyd.Joint
+
+/-- The region of block targets with arbitrarily small mass increments. -/
+def FineRegion {ι : Type} (P : ι → ι → ℝ) (z : ι → ℝ) : Prop :=
+  ∀ h : ℝ, 0 < h → ∃ r N, ∃ R S : ℕ → ι → Space r, Blocks R S N ∧
+    (∀ i j, |gram R N i j - P i j| ≤ h) ∧ (∀ i, z i - gain R S N i ≤ h) ∧ ∀ n i, ‖R n i‖^2 ≤ h
+
+theorem FineRegion.region {ι : Type} {P : ι → ι → ℝ} {z : ι → ℝ} (h : FineRegion P z) : Region P z :=
+  fun η hη => by
+    obtain ⟨r,N,R,S,h₁,h₂,h₃,_⟩ := h η hη
+    exact ⟨r,N,R,S,h₁,h₂,h₃⟩
+
+namespace Trial.Quad
 variable {ι : Type} [Fintype ι] [DecidableEq ι] {n : ℕ} {δ β a ε κ c T e : ℝ} {w z : ι → ℝ}
   {A P : Matrix ι ι ℝ} {S : ℕ → Matrix ι ι ℝ}
 
@@ -53,7 +65,7 @@ theorem Best.walk (hβ : δ*((n+1:ℕ):ℝ) = β) (hc0 : 0 ≤ c)
       D.PosDef → D ∈ capsule ι T e → D*X*D-(G w (Q+X)-G w Q) = r • ((G w (Q+X)-G w Q)*X*D) →
       Matrix.trace X ≤ ε → ∃ g : ι → ℝ, Walk (Fintype.card ι) Q (Q+X) g ∧
         ∀ i, (X*D) i i/w i-κ*Matrix.trace X ≤ g i) {k : ℕ} (hk : k ≤ n) :
-    ∃ g : ι → ℝ, Walk (Fintype.card ι) (0 : Matrix ι ι ℝ) (𝐑 k) g ∧
+    ∃ g : ι → ℝ, FineWalk ε (Fintype.card ι) (0 : Matrix ι ι ℝ) (𝐑 k) g ∧
       ∀ i, flow k 𝐑 𝐃 i/w i-κ*Matrix.trace (𝐑 k) ≤ g i := by
   have hβ0 : 0 ≤ β := by rw [←hβ]; positivity
   induction k with
@@ -66,7 +78,10 @@ theorem Best.walk (hβ : δ*((n+1:ℕ):ℝ) = β) (hc0 : 0 ≤ c)
       (h.feas.prec_pos hδ.le w (Nat.zero_le _)) (hM 0 (Nat.zero_le _))
       (by rw [zero_add,h₀,sub_zero,hU,zero_smul,sub_eq_zero]; exact (h.first_edge hδ hP).symm) hs₀
     rw [zero_add] at hg
-    refine ⟨g,hg,fun i => ?_⟩
+    refine ⟨g,hg.fine fun i => ?_,fun i => ?_⟩
+    · have h₁ := entry_trace (nonneg_psd.mp (h.reach_nn hδ hP.isHermitian (Nat.succ_pos n))) i i
+      rw [Matrix.zero_apply,sub_zero]
+      exact ((le_abs_self _).trans h₁).trans hs₀
     simpa [flow] using hg' i
   | succ k ih =>
     obtain ⟨g,hg,hg'⟩ := ih (by omega)
@@ -82,7 +97,11 @@ theorem Best.walk (hβ : δ*((n+1:ℕ):ℝ) = β) (hc0 : 0 ≤ c)
       (h.feas.prec_pos hδ.le w (by omega)) (hM (k+1) (by omega))
       (by rw [add_sub_cancel,hU,hU']; exact h.next_edge hδ hP (by omega)) (hs k (by omega))
     rw [add_sub_cancel] at hG
-    refine ⟨g+g',hg.trans hG,fun i => ?_⟩
+    have hG₁ : FineWalk ε (Fintype.card ι) (𝐑 k) (𝐑 (k+1)) g' := hG.fine fun i => by
+      have h₁ := entry_trace (nonneg_psd.mp (sub_nonneg.mpr
+        (h.feas.reach_mono hδ w (show k+1 < n+1 by omega)))) i i
+      exact ((le_abs_self _).trans h₁).trans (hs k (by omega))
+    refine ⟨g+g',hg.trans hG₁,fun i => ?_⟩
     have h₁ := hg' i
     have h₂ := hG' i
     rw [Matrix.trace_sub] at h₂
@@ -96,7 +115,7 @@ end
 
 /-- Positive definite targets below the finite comparison are block targets. -/
 theorem region_inner [Nonempty ι] (hP : P.PosDef) (hu : ∀ i, P i i = 1) (hy : Below P z) :
-    Region P z := by
+    FineRegion P z := by
   intro η hη
   let m : ℝ := Fintype.card ι
   have hm : 0 < m := Nat.cast_pos.mpr Fintype.card_pos
@@ -131,10 +150,10 @@ theorem region_inner [Nonempty ι] (hP : P.PosDef) (hu : ∀ i, P i i = 1) (hy :
   let κ := min 1 (η/2)/(4*m)
   have hκ : 0 < κ := by positivity
   obtain ⟨ε₁,hε₁,hE⟩ := edge_walk (ι := ι) (e := e) ha hc hβ.le hT.le hκ
-  let ε := min ε₁ (η/(16*β))
+  let ε := min (min ε₁ (η/(16*β))) η
   have hε : 0 < ε := by positivity
   have hβε : β*ε ≤ η/16 := by
-    calc β*ε ≤ β*(η/(16*β)) := mul_le_mul_of_nonneg_left (min_le_right _ _) hβ.le
+    calc β*ε ≤ β*(η/(16*β)) := mul_le_mul_of_nonneg_left ((min_le_left _ _).trans (min_le_right _ _)) hβ.le
       _ = η/16 := by field_simp
   obtain ⟨L,hL⟩ := small_steps hP hu hβ ha hε
   let n := L+1
@@ -153,16 +172,19 @@ theorem region_inner [Nonempty ι] (hP : P.PosDef) (hu : ∀ i, P i i = 1) (hy :
       reach (n+1) δ P A (cur w S) k) ≤ ε := fun k hk => hs k (by omega)
   have hR := hrest n δ (by omega) hδ (by rw [hδn]; exact le_max_left _ _) z w A S h
   have hc0 : 0 ≤ c := (abs_nonneg _).trans (hbox 0 (Nat.succ_pos n) (Classical.arbitrary ι) (Classical.arbitrary ι))
-  obtain ⟨g,hg,hg'⟩ := h.walk hδ hP hu hw hδn hc0 hcap hbox (hs₀.trans (min_le_left _ _))
-    (fun k hk => (hs' k hk).trans (min_le_left _ _)) (fun Q X D r => hE w Q X D r h.mem) (le_refl n)
+  obtain ⟨g,hg,hg'⟩ := h.walk hδ hP hu hw hδn hc0 hcap hbox (hs₀)
+    hs'
+    (fun Q X D r h₁ h₂ h₃ h₄ h₅ h₆ h₇ h₈ h₉ => hE w Q X D r h.mem h₁ h₂ h₃ h₄ h₅ h₆ h₇ h₈
+      (h₉.trans ((min_le_left _ _).trans (min_le_left _ _)))) (le_refl n)
   let R := reach (n+1) δ P A (cur w S) n
   have hRP : R ≤ P := h.feas.reach_le hδ w (Nat.lt_succ_self n)
   have hR0 : 0 ≤ R := h.reach_nn hδ hP.isHermitian (Nat.lt_succ_self n)
-  have hj : Walk (Fintype.card ι) R P 0 := Walk.jump (matSym (nonneg_psd.mp hR0).isHermitian)
+  have hj : FineWalk ε (Fintype.card ι) R P 0 := Walk.slide hε (matSym (nonneg_psd.mp hR0).isHermitian)
     (matSym hP.isHermitian) (matPSD (nonneg_psd.mp hR0))
     (matPSD (nonneg_psd.mp (sub_nonneg.mpr hRP))) (fun i => (hu i).le)
-  obtain ⟨N',X,Y,hbl,hgr,hga⟩ := (hg.trans hj).blocks hu
-  refine ⟨Fintype.card ι,N',X,Y,hbl,fun i j => by rw [hgr,sub_self,abs_zero]; exact hη.le,fun i => ?_⟩
+  obtain ⟨N',X,Y,hbl,hgr,hga,hms⟩ := (hg.trans hj).blocks hu
+  refine ⟨Fintype.card ι,N',X,Y,hbl,fun i j => by rw [hgr,sub_self,abs_zero]; exact hη.le,
+    fun i => ?_,fun n i => (hms n i).trans (min_le_right _ _)⟩
   let ra := rate n δ P w (reach (n+1) δ P A (cur w S))
   have htr : Matrix.trace R ≤ m := by
     have h₁ := trace_nn (sub_nonneg.mpr hRP)
@@ -246,5 +268,6 @@ theorem region_inner [Nonempty ι] (hP : P.PosDef) (hu : ∀ i, P i i = 1) (hy :
   have h₂ : min 1 (η/2) ≤ η/2 := min_le_right _ _
   linarith
 
-end Lloyd.Joint.Trial.Quad
+end Trial.Quad
+end Lloyd.Joint
 #print axioms Lloyd.Joint.Trial.Quad.region_inner

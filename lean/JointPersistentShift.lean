@@ -146,7 +146,7 @@ theorem Persistent.psd (h : Persistent n d P z) : (Matrix.of P).PosSemidef := by
 /-- Closure at singular matrices. -/
 theorem region_of_below [Nonempty ι] (hP : (Matrix.of P).PosSemidef) (hd : ∀ i, P i i = 1)
     (hl : ∀ τ > 0, ∃ r > (0:ℝ), ∀ θ, 0 ≤ θ → θ ≤ 1 → 2*√θ ≤ r →
-      Quad.Below (Matrix.of (Trial.lift θ P)) (fun i => z i-τ)) : Region P z := by
+      Quad.Below (Matrix.of (Trial.lift θ P)) (fun i => z i-τ)) : FineRegion P z := by
   intro η hη
   obtain ⟨r,hr,hl⟩ := hl (η/2) (half_pos hη)
   let θ := min (min 1 (η/4)) ((r/2)^2)
@@ -162,8 +162,8 @@ theorem region_of_below [Nonempty ι] (hP : (Matrix.of P).PosSemidef) (hd : ∀ 
     exact PosDef.posSemidef_add (hP.smul (sub_nonneg.mpr hθ₁)) (PosDef.one.smul hθ)
   have hu (i : ι) : Matrix.of (Trial.lift θ P) i i = 1 := by
     rw [Matrix.of_apply,Trial.lift,hd,if_pos rfl]; ring
-  obtain ⟨l,N,R,S,hb,hg,hz⟩ := Quad.region_inner hpd hu hp (η/2) (half_pos hη)
-  refine ⟨l,N,R,S,hb,fun i j => ?_,fun i => ?_⟩
+  obtain ⟨l,N,R,S,hb,hg,hz,hm⟩ := Quad.region_inner hpd hu hp (η/2) (half_pos hη)
+  refine ⟨l,N,R,S,hb,fun i j => ?_,fun i => ?_,fun n i => (hm n i).trans (half_le_self hη.le)⟩
   · have h₁ := hg i j
     have h₂ : |Trial.lift θ P i j-P i j| ≤ η/2 := by
       have e : Trial.lift θ P i j-P i j = θ*((if i = j then 1 else 0)-P i j) := by rw [Trial.lift]; ring
@@ -176,11 +176,14 @@ theorem region_of_below [Nonempty ι] (hP : (Matrix.of P).PosSemidef) (hd : ∀ 
     exact (abs_sub_le _ _ _).trans ((add_le_add h₁ h₂).trans_eq (add_halves η))
   · linarith [hz i]
 
-/-- Every persistent target is a block target. -/
-theorem region_of_persistent [Nonempty ι] (a : Regime n d) (h : Persistent n d P z) : Region P z :=
+theorem fine_of_persistent [Nonempty ι] (a : Regime n d) (h : Persistent n d P z) : FineRegion P z :=
   region_of_below h.psd h.diag fun τ hτ => by
     obtain ⟨r,hr,hl⟩ := h.lift a hτ
     exact ⟨r,hr,fun θ h₀ h₁ h₂ => Quad.Below.of_persistent a (hl θ h₀ h₁ h₂)⟩
+
+/-- Every persistent target is a block target. -/
+theorem region_of_persistent [Nonempty ι] (a : Regime n d) (h : Persistent n d P z) : Region P z :=
+  (fine_of_persistent a h).region
 
 end Trial
 

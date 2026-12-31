@@ -40,6 +40,11 @@ theorem regime_exists : Regime (fun k => (k+1)*(k+1)) (fun k => k+1) := by
   simp only [Function.comp_apply,Nat.cast_mul]
   field_simp
 
+/-- Every target of the region has blocks with arbitrarily small mass increments. -/
+theorem Region.fine [Nonempty ι] (h : Region P z) : FineRegion P z := by
+  classical
+  exact Trial.fine_of_persistent regime_exists (h.persistent regime_exists)
+
 /-- The last assertion of the joint sample theorem. -/
 theorem region_convex (P : ι → ι → ℝ) : Convex ℝ {z | Region P z} := by
   classical
@@ -49,7 +54,7 @@ theorem region_convex (P : ι → ι → ℝ) : Convex ℝ {z | Region P z} := b
     rw [this];exact hz
   have h₁ := Region.persistent hz regime_exists
   have h₂ := Region.persistent hy regime_exists
-  refine Trial.region_of_below h₁.psd h₁.diag fun τ hτ => ?_
+  refine (Trial.region_of_below h₁.psd h₁.diag fun τ hτ => ?_).region
   obtain ⟨r,hr,hl⟩ := h₁.lift regime_exists hτ
   obtain ⟨r',hr',hl'⟩ := h₂.lift regime_exists hτ
   refine ⟨min r r',lt_min hr hr',fun θ h₀ h₁ hθ => ?_⟩

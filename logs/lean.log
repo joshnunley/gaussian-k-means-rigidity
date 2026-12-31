@@ -1,4 +1,4 @@
-Thu Dec 31 08:57:18 UTC 2026
+Thu Dec 31 09:35:14 UTC 2026
 Slurm 9638451
 0df444a360eaa60ab8c11dca51a86af692955474
 Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
@@ -366,7 +366,7 @@ dcef2cc48711a2692c7951d1d9cfeb62d149fa7c1396dae41da34d3a2c802247  JointSeedTrans
 1ea6cc6eb65206b8e459c39843fa86762e12a0ae6ab949b77ab04c67a4dace7d  JointPlanScores.lean
 5ecd822095b89992352fccfc0ba47e15aef1b620f201ccb830e147cbaba12c73  JointLowerFixed.lean
 6537d24de896a47c7182b025b7657d44e1bfff96c4f7825022c8c5ca4a25d8f0  JointLower.lean
-e12ca221ba936a8b4af7487b2cc7d51c906c90dc4d5ddbb24039cf7e7c4260ff  JointWalk.lean
+fddf2df4b2a856e56ceda8a0c6d6637c21eca8a1e3909194136350d3e6ea238a  JointWalk.lean
 0e53584fd12be0de79571f51b082f5b7de0cc2b3f9409818eafeab50cb041e57  JointDualUniform.lean
 2e2b2ed4f4d9242b8c8d5cbf4c33a6fefe2a3ddbcd663ade83aaeeb55b0123a9  JointChord.lean
 ec0f22ea669e16697a66536ef591996bca6987845423be94a52141619f75289d  JointDualWeight.lean
@@ -374,10 +374,20 @@ a5eeb58e286c0d19124e13e4a4137255b1096a65ab5a9d6e202d083d4c7f50bb  JointDualEnerg
 042f6f7468d383e4e37a4289030ab40c6467e63ca06c2f6c7ec1c5ae14792981  JointDualCompare.lean
 7b26f57fbc8f682afc8647d64f8229cc4111654f63da23dd951a9ad66cff4be0  JointDualLast.lean
 21bd52f7570e90404359a7c7a3a30ca6d5479ee3ba802f1434bed6b5d7131348  JointEdgeWalk.lean
-6537d2161a737c777e5b52c6ff8dc9bfb7188a966baa84cf7e7463eee22e13d1  JointUpperInner.lean
-4fa32770310d8fe818d46f9abc3fbe718ea9ad40c7eae1161aa915dd723ab91d  JointPersistentShift.lean
-eac22a3687e739deb3ceb51a9ea936e356df179d396693eaf4cd6178b24e7c42  JointConvex.lean
+07780920c62cfc47477bb496f09b86517da01a1fdf2c4126b4adce07584f59f4  JointUpperInner.lean
+b725ef64014720f59d01bb2a152831463241a1f9c85ed8c160a196c0846df45b  JointPersistentShift.lean
+5e01b14a9cd70b6243bd0978bf192218b66608f680ae06940978fbb0032ae8b4  JointConvex.lean
 b38875dcb12efe74875804884605ec651a51c93a17087f17dca020cf96d7fe8e  JointSampleTheorems.lean
+42e96b5027e960104537daaed04b427e2319739a20c3fc7e500d19008136b634  JointSpread.lean
+dc77d299d8d06d323a199e62e64af7307bb25acd851ca4d6690843ffa6777c87  JointEnergy.lean
+f0ca36ce38443044965d0553b9897d582bb1ca8cca8b06ffaa328d09255089da  JointSettle.lean
+f5a039e4b2e21fec64d0470a5c69ffca71da85b401574c4254c7f44e733fb49f  JointNear.lean
+c02e97cfe8f5c32fa83ce43e837321a955f2d55e2ffce51b17e61ad543f9e261  JointTriple.lean
+35a2c17470f6174f4c06908b18830ae5fd93faf3223976d0e0b650f20e0e615d  JointTripleRegion.lean
+81bd3256183d27c842c9ab241ac7f59d5cd07c6127a6669ee3adc87461bf65e2  JointThreeFitsLower.lean
+a2aae8354248954b5a12665ef59e19d7b186cf217c94cb1316e74ad2684164b4  JointSegment.lean
+6732120c7c96f9e385bc78cc47bc3f4507cdef37417c7b4fb9f3f9e0946b4217  JointThreeFitsUpper.lean
+f7d259a14b59953dff67b82fbd7fdcc049f0ec6bd8432245509df5944b995a1d  JointThreeFits.lean
 
 Checking Inverse.lean
 'Lloyd.Face.Profile.near' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1687,5 +1697,35 @@ Checking JointSampleTheorems.lean
 'Lloyd.Joint.optimal_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Lloyd.Joint.optimal_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Lloyd.Joint.good_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSpread.lean
+
+Checking JointEnergy.lean
+'Lloyd.Joint.Blocks.near_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSettle.lean
+'Lloyd.Joint.Blocks.settled' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointNear.lean
+'Lloyd.Joint.near_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointTriple.lean
+'Lloyd.Joint.Blocks.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointTripleRegion.lean
+'Lloyd.Joint.triple_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointThreeFitsLower.lean
+'Lloyd.Joint.three_fits_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointSegment.lean
+'Lloyd.Joint.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointThreeFitsUpper.lean
+'Lloyd.Joint.triple_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking JointThreeFits.lean
+'Lloyd.Joint.three_fits_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Joint.three_fits_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
 All modules passed.
-Thu Dec 31 09:04:39 UTC 2026
+Thu Dec 31 09:43:05 UTC 2026
