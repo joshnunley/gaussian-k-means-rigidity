@@ -1,9 +1,9 @@
-Thu Dec 31 09:35:14 UTC 2026
+Thu Dec 31 09:44:03 UTC 2026
 Slurm 9638451, same clean build as lean.log
 Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
 
 Checking all named statements
-efa35d8535467e97e1944725928031a674d704c65a944d702341410f0ae16085  AllStatements.lean
+e7c50a5bdd97935a04d84dcad52deb2f348c5f1528596a1b6d303028c7b985b9  AllStatements.lean
 'Lloyd.Face.Axis.κcont' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Lloyd.Face.Axis.κderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Lloyd.Face.Axis.κidentity' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -2338,5 +2338,16 @@ efa35d8535467e97e1944725928031a674d704c65a944d702341410f0ae16085  AllStatements.
 'Lloyd.Joint.two_times' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Lloyd.Joint.upper_area' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Lloyd.Joint.weighted_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Gauss.concave_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Gauss.midpoint_integration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Gauss.midpoint_integration_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.deficit_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.dimension_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.face_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.gain_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.offset_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.pairwise_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.section_strictness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.smoothing_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
 All reports passed.
-Thu Dec 31 09:43:05 UTC 2026
+Thu Dec 31 09:51:54 UTC 2026

@@ -2,7 +2,7 @@
 
 Theorems 10, 11, 12 and 13 of the paper are proved in Lean. The final statements are in [JointSampleTheorems](lean/JointSampleTheorems.lean) and, for Theorem 12, in [JointThreeFits](lean/JointThreeFits.lean). Their only hypothesis on the dimensions is `Regime n d`.
 
-Version `v2.0.0` has 195 joint modules through [JointInitialJump](lean/JointInitialJump.lean). They contain the deterministic hierarchy and path arguments, empirical continuity estimates, Gaussian predictions, the full-sample finite comparison, and versions of the sample theorems with the hypotheses `Upper` and `Lower`. The 103 modules added after `v2.0.0` prove `Upper` and `Lower` from `Regime`, and Theorem 12. The population results have a separate [statement map](README.md#population-results).
+Version `v2.0.0` has 195 joint modules through [JointInitialJump](lean/JointInitialJump.lean). They contain the deterministic hierarchy and path arguments, empirical continuity estimates, Gaussian predictions, the full-sample finite comparison, and versions of the sample theorems with the hypotheses `Upper` and `Lower`. 103 of the modules added after `v2.0.0` prove `Upper` and `Lower` from `Regime`, and Theorem 12. The population results have a separate [statement map](README.md#population-results).
 
 Use namespace `Lloyd.Joint` below. Names starting with `Trial.` are in its subnamespace for the upper bound. The complete import order is in [modules.txt](lean/modules.txt). The main [README](README.md) gives the toolchain, pinned dependencies and clean build command.
 

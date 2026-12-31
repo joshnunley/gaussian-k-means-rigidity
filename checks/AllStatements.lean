@@ -384,6 +384,7 @@ import JointThreeFitsLower
 import JointSegment
 import JointThreeFitsUpper
 import JointThreeFits
+import PopulationStatements
 
 #print axioms Lloyd.Face.Axis.κcont
 #print axioms Lloyd.Face.Axis.κderiv
@@ -2715,3 +2716,14 @@ import JointThreeFits
 #print axioms Lloyd.Joint.two_times
 #print axioms Lloyd.Joint.upper_area
 #print axioms Lloyd.Joint.weighted_telescope
+#print axioms Lloyd.Gauss.concave_midpoint
+#print axioms Lloyd.Gauss.midpoint_integration
+#print axioms Lloyd.Gauss.midpoint_integration_line
+#print axioms Lloyd.Geometry.deficit_lemma
+#print axioms Lloyd.Geometry.dimension_stability
+#print axioms Lloyd.Geometry.face_rigidity
+#print axioms Lloyd.Geometry.gain_lemma
+#print axioms Lloyd.Geometry.offset_lemma
+#print axioms Lloyd.Geometry.pairwise_optimality
+#print axioms Lloyd.Geometry.section_strictness
+#print axioms Lloyd.Geometry.smoothing_lemma

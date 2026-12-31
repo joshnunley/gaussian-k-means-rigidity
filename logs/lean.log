@@ -1,4 +1,4 @@
-Thu Dec 31 09:35:14 UTC 2026
+Thu Dec 31 09:44:03 UTC 2026
 Slurm 9638451
 0df444a360eaa60ab8c11dca51a86af692955474
 Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
@@ -388,6 +388,7 @@ c02e97cfe8f5c32fa83ce43e837321a955f2d55e2ffce51b17e61ad543f9e261  JointTriple.le
 a2aae8354248954b5a12665ef59e19d7b186cf217c94cb1316e74ad2684164b4  JointSegment.lean
 6732120c7c96f9e385bc78cc47bc3f4507cdef37417c7b4fb9f3f9e0946b4217  JointThreeFitsUpper.lean
 f7d259a14b59953dff67b82fbd7fdcc049f0ec6bd8432245509df5944b995a1d  JointThreeFits.lean
+512c492ea7b4a725a5709b43c8bef3b433ff543989cffbefe41aae89f087d22c  PopulationStatements.lean
 
 Checking Inverse.lean
 'Lloyd.Face.Profile.near' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1727,5 +1728,17 @@ Checking JointThreeFitsUpper.lean
 Checking JointThreeFits.lean
 'Lloyd.Joint.three_fits_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Lloyd.Joint.three_fits_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking PopulationStatements.lean
+'Lloyd.Gauss.midpoint_integration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Gauss.midpoint_integration_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.section_strictness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.offset_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.gain_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.smoothing_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.deficit_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.pairwise_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.dimension_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lloyd.Geometry.face_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
 All modules passed.
-Thu Dec 31 09:43:05 UTC 2026
+Thu Dec 31 09:51:54 UTC 2026
